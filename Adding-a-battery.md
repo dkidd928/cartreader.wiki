@@ -1,0 +1,26 @@
+Since the Cart Reader does not need a PC to operate you can make it truly portable by adding a battery. 
+
+[![](https://dl.dropboxusercontent.com/s/2dx20mt1avun1we/v17bat_yttb.jpg?dl=1)](https://www.youtube.com/watch?v=g2AnwpaUkwg)     
+
+#### Warning: Only use a high-quality battery you bought from a reliable vendor. Check for short-circuits in your soldering work before inserting the battery. Never insert the battery into the holder the wrong way as it will kill the module in seconds. Use with extreme caution as 18650 batteries are known to explode if improperly handled.
+
+#### 1) First you need to buy [this battery module](https://www.ebay.com/itm/Micro-USB-Wemos-ESP32-18650-Battery-ShieldV3-ESP-32-LED-for-Arduino-Raspberry-Pi/312004434623) and a matching 18650 battery. 
+
+![image](https://dl.dropboxusercontent.com/s/40yb536lyb4mv8w/battery%20%280%29.jpg?dl=1)   
+
+#### 2) Next connect the battery module to both the Arduino Mega and the Cart Reader shield.    
+
+![image](https://dl.dropboxusercontent.com/s/zjter6hkuwjxvf9/bat_con.jpg?dl=1)  
+
+Connect blue to blue, red to red, orange to orange and brown to brown.
+
+![image](https://dl.dropboxusercontent.com/s/vm7flxl0bh0rx67/batteryconn.jpg?dl=1)  
+
+#### 3) Print out the new parts [(1)](https://github.com/sanni/cartreader/blob/master/extras/3dprint/backplate_battery.stl) [(2)](https://github.com/sanni/cartreader/blob/master/extras/3dprint/sidewall_battery.stl) that connect the battery module to the Cart Reader.    
+
+#### 4) Put everything together.    
+
+![image](https://dl.dropboxusercontent.com/s/xvriulinbulb5wr/battery_back.jpg?dl=1)     
+![image](https://dl.dropboxusercontent.com/s/2y6wbhdv7pe19eh/IMG_20180901_194335087.jpg?dl=1)     
+
+#### 5) As soon as you plug in a microUSB cable into the Arduino's USB port the 18650 battery will be charged at 500mA. The battery module will automatically convert the 3.7V of the battery to 5V for use with the cart reader. The switch and the two USB ports on the battery module do not serve any purpose anymore. In this configuration there always has to be a battery inserted into the battery module or else the Arduino will not turn on.        

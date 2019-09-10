@@ -1,0 +1,13 @@
+The PIC12F629 needs to be flashed with the [snescic-lock-resync.hex](https://github.com/mrehkopf/sd2snes/blob/master/cic/snescic-lock-resync.hex) before soldering it to the Cart Reader PCB if you want to dump SA1 SNES games.  
+
+You can either buy a [PICkit3](https://www.ebay.com/itm/PICkit3-PIC-KIT3-Debugger-Programmer-Emulator-PIC-Controller-Development-board/400926122453) or similar programmer and an [SOIC 8 adapter](https://www.ebay.com/itm/1PCS-SOIC8-SOP8-to-DIP8-EZ-Programmer-Adapter-Socket-Converter-module-wide150mil/222122979750) from ebay to flash the PIC12F629...    
+
+...or you can build a simple PIC flasher for the COM port using the schematic provided here but you need to adapt the pinout from the PIC16F84 to the PIC12F629. Usually newer laptops or USB to Serial adapters will not work though.  
+
+![image](https://dl.dropboxusercontent.com/s/jn0gqsnjisbm8xg/pic_prog_schematic.gif?dl=1)      
+Source: http://www.instructables.com/id/Simple-JDM-PIC-Programmer/    
+
+![image](https://dl.dropboxusercontent.com/s/7c6ql87mu4dh70a/12f629.jpg?dl=1)   
+
+In [WxPic](https://www.dropbox.com/s/2bkt0gb0l2i3uho/WxPic-V1.3.1R229-installer.exe?dl=1) choose "COM84 programmer for serial port" as interface type.   
+You also need to copy this [PIC12F629.dev](https://www.dropbox.com/s/n6himyfqqhl4hbj/PIC12F629.dev?dl=1) file from MPLAB into the devices folder.   
