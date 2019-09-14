@@ -1,3 +1,5 @@
+![image](https://dl.dropboxusercontent.com/s/mibcigvdexhesj8/toppage.jpg?dl=1) 
+
 You need to print the following parts for the full case:   
 - [case_top.stl](https://github.com/sanni/cartreader/blob/master/extras/3dprint/case_top.stl)   
 - [case_bottom](https://github.com/sanni/cartreader/blob/master/extras/3dprint/case_bottom.stl)   
