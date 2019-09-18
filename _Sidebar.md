@@ -29,6 +29,10 @@
 [[Dumping SA1 cartridges]]   
 [[Reflashing SNES Repros]]   
 
+# NES and Famicom  
+[[Dumping NES Games]]   
+[[Dumping Famicom Games]]  
+
 # Game Boy    
 [[Reading a Game Boy rom]]   
 [[Reflashing NP GB Memory carts]]   
