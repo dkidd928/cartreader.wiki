@@ -43,7 +43,7 @@
 [[Reflashing GBA repros]]   
 
 # SEGA   
-[[ReadingMega Drive games]]   
+[[Reading Mega Drive games]]   
 [[Mega Drives saves and Emus]]   
 [[Reading Master System games]]   
 
