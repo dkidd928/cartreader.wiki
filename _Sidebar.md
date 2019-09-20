@@ -43,9 +43,9 @@
 [[Reflashing GBA repros]]   
 
 # SEGA   
-[[Reading SEGA Mega Drive games]]   
+[[ReadingMega Drive games]]   
 [[Mega Drives saves and Emus]]   
-[[Reading SEGA Master System games]]   
+[[Reading Master System games]]   
 
 # Flash- and Eproms   
 [[AM29F016/AM29F032]]   
