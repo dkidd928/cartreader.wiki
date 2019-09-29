@@ -44,9 +44,5 @@ Be careful the 22uF tantalum capacitor(positive side is marked with a line and f
 #### 14) Add the N64 slot sleeve.   
 ![image](https://dl.dropboxusercontent.com/s/ah4w1rtmmvp3avv/12.png?dl=1)   
 
-#### 15) Pictures of a finished Cart Reader with battery add-on.     
-![image](https://dl.dropboxusercontent.com/s/k1wewmbwp2yksuj/cartreader_finished%20%281%29.jpg?dl=1)   
-
-![image](https://dl.dropboxusercontent.com/s/f3l3h7b92dbcmku/cartreader_finished%20%282%29.jpg?dl=1)   
-
-![image](https://dl.dropboxusercontent.com/s/3sl3zx97azxotyg/cartreader_finished%20%283%29.jpg?dl=1)   
+#### 15) Pictures of a soldered Cart Reader PCB (22uF tantalum cap was replaced by 47uF electrolytic since I didn't have the tantalum at hand and an additional 470uF cap was added between 5V and GND to improve SA-1 compatibility).     
+![image](https://dl.dropboxusercontent.com/s/n6nwd7qkodnojwd/builtpcb.jpg?dl=1)   
