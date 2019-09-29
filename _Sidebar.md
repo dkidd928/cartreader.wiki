@@ -1,15 +1,15 @@
 # Build Instructions   
 [[Needed Parts]]    
-[[Flashing the snesCIC]]  
+[[How to flash the Arduino]]   
 [[How to build the PCB]]  
 
 # Addons
+[[Flashing the snesCIC]]  
 [[Adding an enclosure]]     
 [[Adding a battery]]   
 [[Flash- and Eprom Adapter]]   
 
 # Basic Operation   
-[[How to flash the Arduino]]   
 [[User Guide]]   
 
 # More Information   
