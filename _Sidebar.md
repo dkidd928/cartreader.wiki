@@ -55,10 +55,3 @@
 [[MX29LV320]]   
 [[S29GL032]]   
 [[M27C322]]   
-
-# Hardware Variants   
-[[Cart Reader V1]]  
-[[Cart Reader 64]]  
-[[Cart Reader V2]]  
-[[Cart Reader MD]]  
-[[Cart Reader V3]]  
