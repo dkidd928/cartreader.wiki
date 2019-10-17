@@ -16,7 +16,7 @@ Connect blue to blue, red to red, orange to orange and brown to brown.
 
 ![image](https://dl.dropboxusercontent.com/s/vm7flxl0bh0rx67/batteryconn.jpg?dl=1)  
 
-#### 3) Print out the new parts [(1)](https://github.com/sanni/cartreader/blob/master/extras/3dprint/backplate_battery.stl) [(2)](https://github.com/sanni/cartreader/blob/master/extras/3dprint/sidewall_battery.stl) that connect the battery module to the Cart Reader.    
+#### 3) Print out the new parts [(1)](https://github.com/sanni/cartreader/blob/master/case/backplate_battery.stl) [(2)](https://github.com/sanni/cartreader/blob/master/case/sidewall_battery.stl) that connect the battery module to the Cart Reader.    
 
 #### 4) Put everything together.    
 
