@@ -11,7 +11,7 @@ In case something is out of stock at LCSC you can have a look at the "Parts list
 
 ## Arduino modules:   
 **Arduino Mega 2560:** https://www.aliexpress.com/item/32517341214.html      
-**microSD Module(can be converted to full-size SD using [the optional SD PCB](https://github.com/sanni/cartreader/raw/master/extras/pcb/sd_adapter.zip) if needed):** http://www.ebay.com/itm/Micro-SD-Storage-Board-Mciro-SD-TF-Card-Memory-Shield-Module-SPI-For-Arduino-/261720518170?   
+**microSD Module(can be converted to full-size SD using [the optional SD PCB](https://github.com/sanni/cartreader/raw/master/pcb/sd_adapter.zip) if needed):** http://www.ebay.com/itm/Micro-SD-Storage-Board-Mciro-SD-TF-Card-Memory-Shield-Module-SPI-For-Arduino-/261720518170?   
 **OLED display(cart reader can work without a display using Serial Monitor too):** http://www.aliexpress.com/item/1pcs-0-96-white-0-96-inch-OLED-module-New-128X64-OLED-LCD-LED-Display-Module/32640136921.html   
 **Clock Generator(only needed for some special SNES carts):** https://www.ebay.com/itm/123038197506   
 Total: $16  
@@ -25,11 +25,11 @@ Total: $16
 Total: $13   
 
 ## Cart Reader PCB:  
-Upload the file [cartreader.zip](https://github.com/sanni/cartreader/raw/master/extras/pcb/cartreader.zip) to a PCB manufacturer like [JLCPCB](https://jlcpcb.com/quote). [Default settings](https://www.dropbox.com/s/06dnus50ikmsmya/pcb16.jpg?dl=0) are fine, just select the color you prefer.   
+Upload the file [cartreader.zip](https://github.com/sanni/cartreader/raw/master/pcb/cartreader.zip) to a PCB manufacturer like [JLCPCB](https://jlcpcb.com/quote). [Default settings](https://www.dropbox.com/s/06dnus50ikmsmya/pcb16.jpg?dl=0) are fine, just select the color you prefer.   
 Total: $2 (if it's your first time ordering from JLCPCB you get free shipping)    
 
 ## 3D printed parts:
-Upload the [combined STL file](https://github.com/sanni/cartreader/blob/master/extras/3dprint/combined_no_tabs.stl) to a 3d printer service like [Craftcloud3d](https://www.craftcloud3d.com/), select mm as units and PLA as material or print the [separate parts](https://github.com/sanni/cartreader/tree/master/extras/3dprint) yourself.     
+Upload the [combined STL file](https://github.com/sanni/cartreader/blob/master/case/combined_no_tabs.stl) to a 3d printer service like [Craftcloud3d](https://www.craftcloud3d.com/), select mm as units and PLA as material or print the [separate parts](https://github.com/sanni/cartreader/tree/master/case) yourself.     
 Total: $14 (or free if you know someone with a 3D printer)
 
 ## Screws:   
@@ -63,7 +63,7 @@ If you buy parts for 10 Cart Readers at once you only pay ~$280 which brings the
 | Cart slot | N64 Controller Extension | 10 | 1 | 10x | $14.90 | https://www.aliexpress.com/item/Data-NEW-Best-Price-6-Feet-Durable-Extended-Extension-Cable-Cord-for-Nintendo-64-N64-Controller/32908171331.html |  
 | Cart slot | N64 cart slot | 10 | 1 | 1x | $16.86 | https://www.aliexpress.com/item/10PCS-50Pins-Slot-for-Sega-Mark-III-Or-For-N64-Game-Cartridge-for-Nintendo-64-Console/32840171489.html |  
 | Cart slot | SNES cart slot | 10 | 1 | 1x | $20.03 | https://www.aliexpress.com/item/for-SFC-SNES-Card-Slot-2-5mm-Interval/32628476315.html |  
-| Case | 3D Print | 1 | 1 | 10x | $6.00 | 130g PLA and 20h print time total for 10 sets. https://github.com/sanni/cartreader/blob/master/extras/3dprint/combined_no_tabs.stl 
+| Case | 3D Print | 1 | 1 | 10x | $6.00 | 130g PLA and 20h print time total for 10 sets. https://github.com/sanni/cartreader/blob/master/case/combined_no_tabs.stl 
 | Case | Rubber feet | 100 | 5 | 1x | $1.34 | https://www.ebay.com/itm/192129706293 |  
 | Case | M2x8 screw | 20 | 5 | 3x | $3 | https://www.ebay.com/itm/153446789295 |  
 | Case | M3*15 female spacer | 50 | 3 | 1x | $2.56 | https://www.ebay.com/itm/161851888098 |  
@@ -82,4 +82,4 @@ If you buy parts for 10 Cart Readers at once you only pay ~$280 which brings the
 | Electronics | RGB LED | 20 | 1 | 1x | $2.04 | https://www.ebay.com/itm/351492942441 |  
 | Electronics | SMD push button (4.3MM) | 50 | 2 | 1x | $1.87 | https://www.aliexpress.com/item/4-4-1-5MM-4x4x1-5H-1-5MM-SMD-4-Waterproof-copper-head-Touch-micro-switch/2024658734.html |  
 | Electronics | THT slide switch | 50 | 5 | 1x | $1.58 | https://www.aliexpress.com/item/50PCS-YT1998Y-SK12D07-Toggle-Switch-3Pin-PCB-2-Position-1P2T-SPDT-Miniature-Slide-Switch-Side-Knob/32827322833.html | 
-| PCB | Cart Reader PCB | 10 | 1 | 1x | $9.41 | https://jlcpcb.com/quote https://github.com/sanni/cartreader/raw/master/extras/pcb/cartreader.zip 
+| PCB | Cart Reader PCB | 10 | 1 | 1x | $9.41 | https://jlcpcb.com/quote https://github.com/sanni/cartreader/raw/master/pcb/cartreader.zip 
