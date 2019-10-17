@@ -26,14 +26,7 @@ Step 5) On your PC install the [CH341 driver.](https://github.com/sanni/cartread
 Step 6) Connect the Cart Reader 64 to your PC using a micro USB cable. IMPORTANT: Do not connect anything to the barrel plug!    
 
 ![image](https://placehold.it/15/ef4708/000000?text=+)
-Step 7) Download and open the [the Cartreader Control.exe](https://github.com/sanni/cartreader/raw/master/extras/control/Cartreader%20Control.zip) program.
-
-![image](https://placehold.it/15/ef4708/000000?text=+)
-Step 8) Select the COM port the Arduino Mega inside the Cart Reader 64 got assigned and you should be greeted with the following screen:   
-
-![image](https://dl.dropboxusercontent.com/s/5erhq67gyap8g0j/cartcontrol64.jpg?dl=1)   
-
-The buttons at the bottom control the Cart Reader 64. With 0-6 you choose a menu option. With UP/DOWN you can browse pages in the filebrowser and Reset resets the Arduino Mega.   
+Step 7) Download the Arduino IDE and open the Serial Monitor
 
 If you want to dump a different cartridge unplug the Cart Reader 64 from your PC's USB port first, then change the cartridge. 
 
