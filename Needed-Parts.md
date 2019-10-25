@@ -13,7 +13,7 @@ In case something is out of stock at LCSC you can have a look at the "Parts list
 **Arduino Mega 2560:** https://www.aliexpress.com/item/32517341214.html      
 **microSD Module(can be converted to full-size SD using [the optional SD PCB](https://github.com/sanni/cartreader/raw/master/pcb/sd_adapter.zip) if needed):** http://www.ebay.com/itm/Micro-SD-Storage-Board-Mciro-SD-TF-Card-Memory-Shield-Module-SPI-For-Arduino-/261720518170?   
 **OLED display(cart reader can work without a display using Serial Monitor too):** http://www.aliexpress.com/item/1pcs-0-96-white-0-96-inch-OLED-module-New-128X64-OLED-LCD-LED-Display-Module/32640136921.html   
-**Clock Generator(only needed for some special SNES carts):** https://www.ebay.com/itm/123038197506   
+**SI5351A I2C Clock Generator(only needed for some special SNES carts):** https://www.ebay.com/itm/273961342468   
 Total: $16  
 
 ## Cartridge slots:    
