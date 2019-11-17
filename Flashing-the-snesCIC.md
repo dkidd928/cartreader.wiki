@@ -1,4 +1,4 @@
-The PIC12F629 needs to be flashed with the [snesCIC](https://github.com/mrehkopf/sd2snes) before soldering it to the Cart Reader PCB if you want to dump SA1 SNES games. Follow the link and click on the green "Clone or download" button and choose "Download zip". Then extract the zip and flash use the snescic-lock-resync.hex found inside the /cic folder.    
+The PIC12F629 needs to be flashed with the [snesCIC](https://github.com/mrehkopf/sd2snes) before soldering it to the Cart Reader PCB if you want to dump SA1 SNES games. Follow the link and click on the green "Clone or download" button and choose "Download zip". Then extract the zip and flash the snescic-lock-resync.hex found inside the /cic folder.    
 
 - You can either buy a [PICkit3](https://www.ebay.com/itm/123877722574) or similar programmer and an [SOIC 8 adapter](https://www.ebay.com/itm/1PCS-SOIC8-SOP8-to-DIP8-EZ-Programmer-Adapter-Socket-Converter-module-wide150mil/222122979750) from eBay to flash the PIC12F629.     
 
