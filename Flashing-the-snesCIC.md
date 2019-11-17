@@ -1,8 +1,11 @@
-The PIC12F629 needs to be flashed with the [snesCIC](https://github.com/mrehkopf/sd2snes) before soldering it to the Cart Reader PCB if you want to dump SA1 SNES games. Click on the green "Clone or download" button and choose "Download zip". Then extract the zip and flash use the snescic-lock-resync.hex found inside the /cic folder.    
+The PIC12F629 needs to be flashed with the [snesCIC](https://github.com/mrehkopf/sd2snes) before soldering it to the Cart Reader PCB if you want to dump SA1 SNES games. Follow the link and click on the green "Clone or download" button and choose "Download zip". Then extract the zip and flash use the snescic-lock-resync.hex found inside the /cic folder.    
 
-You can either buy a [PICkit3](https://www.ebay.com/itm/PICkit3-PIC-KIT3-Debugger-Programmer-Emulator-PIC-Controller-Development-board/400926122453) or similar programmer and an [SOIC 8 adapter](https://www.ebay.com/itm/1PCS-SOIC8-SOP8-to-DIP8-EZ-Programmer-Adapter-Socket-Converter-module-wide150mil/222122979750) from ebay to flash the PIC12F629...    
+- You can either buy a [PICkit3](https://www.ebay.com/itm/123877722574) or similar programmer and an [SOIC 8 adapter](https://www.ebay.com/itm/1PCS-SOIC8-SOP8-to-DIP8-EZ-Programmer-Adapter-Socket-Converter-module-wide150mil/222122979750) from eBay to flash the PIC12F629.     
 
-...or you can build a simple PIC flasher for the COM port using the schematic provided here but you need to adapt the pinout from the PIC16F84 to the PIC12F629. Usually newer laptops or USB to Serial adapters will not work though.  
+![image](https://dl.dropboxusercontent.com/s/odla90ty5dgz15t/pickittt.jpg?dl=1)   
+Manual: https://ww1.microchip.com/downloads/en/devicedoc/41190c.pdf    
+
+- Or you can build a simple PIC flasher for the COM port using the schematic provided here but you need to adapt the pinout from the PIC16F84 to the PIC12F629. Usually newer laptops or USB to Serial adapters will not work though.  
 
 ![image](https://dl.dropboxusercontent.com/s/jn0gqsnjisbm8xg/pic_prog_schematic.gif?dl=1)      
 Source: http://www.instructables.com/id/Simple-JDM-PIC-Programmer/    
