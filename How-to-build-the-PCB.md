@@ -27,7 +27,7 @@ Be careful the 22uF tantalum capacitor(positive side is marked with a line and f
 #### 7) Solder N64 controller plug.    
 ![image](https://dl.dropboxusercontent.com/s/vcujne7fzmb6r2v/7.png?dl=1)   
 
-#### 8) Install the Adafruit Clock Generator and the SD module of your choice, both the microSD module and the full-size module have their own connector.   
+#### 8) Install the Adafruit Clock Generator and the SD module of your choice, both the microSD module and the full-size module have their own connector. Be sure to solder the pinheader to the Clock Generator the right way. The 0, 1, 2 etc. markings on the clock gen PCB need to align with the CLK0, CLK1, CLK2 print on the Cart Reader PCB.     
 ![image](https://dl.dropboxusercontent.com/s/ehbay8k0ff79gdu/82.png?dl=1)   
 
 ![image](https://dl.dropboxusercontent.com/s/3mnnb0802d4k4j5/8.png?dl=1)   
