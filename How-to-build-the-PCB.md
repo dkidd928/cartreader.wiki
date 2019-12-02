@@ -8,26 +8,26 @@ Both parts are not needed anymore but you can keep them in case you want to use 
 ![image](https://dl.dropboxusercontent.com/s/38ad01xbej3k1rx/0.png?dl=1)   
 
 #### 2) Solder SMD parts.     
-Be careful the 22uF tantalum capacitor(positive side is marked with a line and faces the 22uF marking on the PCB) and the PIC microcontroller(dot on chip lines up with notch on PCB) have to be soldered in a certain orientation. The PIC also has to be [flashed with the snesCIC code](https://github.com/sanni/cartreader/wiki/Flashing-the-snesCIC) before you solder it to the PCB. The voltage regulator here is 3.3V, so you can't re-use the one you desoldered earlier. The 100nF capacitor and the resistors are not polarized and can be soldered in any orientation.    
+Be careful the 22uF tantalum capacitor(positive side is marked with a line and faces the 22uF marking on the PCB) and the PIC microcontroller(the dot on the chip lines up with the notch on PCB) have to be soldered in a certain orientation. The PIC also has to be [flashed with the snesCIC code](https://github.com/sanni/cartreader/wiki/Flashing-the-snesCIC) before you solder it to the PCB. The voltage regulator here is 3.3V, so you can't re-use the one you desoldered earlier. The 100nF capacitor and the resistors are not polarized and can be soldered in any orientation.    
 ![image](https://dl.dropboxusercontent.com/s/g3qb3azseqfexck/2.png?dl=1)   
 
 #### 3) Solder the GBA slot, the switches, the male pin-headers and the female pin-headers for the clock generator and for the mSD and/or full-size SD module.    
 ![image](https://dl.dropboxusercontent.com/s/yl97fuhrrlc6qup/3.png?dl=1)   
 
-#### 4) Solder SNES slot incl. the SNES spacer, Mega Drive slot, N64 slot and the two push buttons. Be careful not to short the pins of the buttons to the metal casing, which can easily happen if you use too much solder.    
+#### 4) Solder SNES slot incl. the SNES spacer, Mega Drive slot, N64 slot and the two pushbuttons. Be careful not to short the pins of the buttons to the metal casing, which can easily happen if you use too much solder.    
 ![image](https://dl.dropboxusercontent.com/s/jkxocrokzlb6l33/4.png?dl=1)   
 
 #### 5) Solder OLED and configure the two OLED solder jumpers depending on whether [pin 1 of the OLED is GND or VCC.](https://dl.dropboxusercontent.com/s/1lpkaau5pjib50o/oledtype.jpg?dl=0)    
 ![image](https://dl.dropboxusercontent.com/s/upuiektapg3g9vo/5.png?dl=1)   
 ![image](https://dl.dropboxusercontent.com/s/mftvmhs1y0o9hxg/oledconfig.jpg?dl=1)   
 
-#### 6) Install the SD spacer using some double-sided sticky tape or hotglue and solder the legs of the LED as shown, be careful not to short anything.    
+#### 6) Install the SD spacer using some double-sided sticky tape or hot glue and solder the legs of the LED as shown, be careful not to short anything. Red, green and blue are negative pins. The longer leg of the LED is positive. The positive pin is marked on the PCB with a circle around the hole.      
 ![image](https://dl.dropboxusercontent.com/s/d7zlxckfm56xcf7/6.png?dl=1)   
 
 #### 7) Solder N64 controller plug.    
 ![image](https://dl.dropboxusercontent.com/s/vcujne7fzmb6r2v/7.png?dl=1)   
 
-#### 8) Install the Adafruit Clock Generator and the SD module of your choice, both the microSD module and the full-size module have their own connector. Be sure to solder the pinheader to the Clock Generator the right way. The 0, 1, 2 etc. markings on the clock gen PCB need to align with the CLK0, CLK1, CLK2 print on the Cart Reader PCB.     
+#### 8) Install the Adafruit Clock Generator and the SD module of your choice, both the microSD module and the full-size module have their own connector. Be sure to solder the pin header to the Clock Generator the right way. The 0, 1, 2 etc. markings on the clock gen PCB need to align with the CLK0, CLK1, CLK2 print on the Cart Reader PCB.     
 ![image](https://dl.dropboxusercontent.com/s/ehbay8k0ff79gdu/82.png?dl=1)   
 
 ![image](https://dl.dropboxusercontent.com/s/3mnnb0802d4k4j5/8.png?dl=1)   
