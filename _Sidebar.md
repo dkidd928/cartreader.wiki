@@ -27,7 +27,8 @@
 # Super Nintendo   
 [[Dumping Nintendo Power Games]]   
 [[Dumping SA1 cartridges]]   
-[[Reflashing SNES Repros]]   
+[[Reflashing SNES Repros]]  
+[[Reflashing BS-X 8M carts]] 
 
 # NES and Famicom  
 [[Dumping NES Games]]   
