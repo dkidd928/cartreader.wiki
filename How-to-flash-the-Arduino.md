@@ -2,7 +2,7 @@ The Cart Reader's firmware is released as source code and needs to be compiled b
 Each Cart Reader release comes with a preconfigured and tested portable Arduino IDE tailored for that specific release which includes the Cart_Reader sketch as well as all the needed libraries and does not interfere with any previous Arduino installation. 
 
 ### To upload the firmware to the Cart Reader please follow these steps:    
-**0)** Plug your Arduino Mega into a USB port.
+**0)** Plug your Arduino Mega into a USB port. If the Cart Reader is already fully assembled the ON/OFF switch needs to be set to ON.    
 
 **1)** Download and extract VX.X_Portable.zip from the [Releases](https://github.com/sanni/cartreader/releases) tab.   
 
