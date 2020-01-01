@@ -8,3 +8,5 @@ You should also install the optional 470uF capacitor(see build guide) to improve
 ![](https://images-na.ssl-images-amazon.com/images/I/51FY6qmN3QL._SY355_.jpg)  
 
 If the Cart Reader hangs on erasing then your power supply is not good enough. 
+
+[![](https://dl.dropboxusercontent.com/s/25eb0x87g6ko4mr/reflashsat.jpg?dl=1)](https://www.youtube.com/watch?v=82fBadcm1bY) 
