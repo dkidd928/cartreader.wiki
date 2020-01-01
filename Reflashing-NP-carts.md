@@ -7,7 +7,7 @@ After selecting the "NPower SF Memory" option found in the "Super Nintendo" sub-
 You can also read/write the save game in this menu. 
 
 ### Reflashing the whole cartridge
-To flash something new you need to go to the "Flash Menu" under "NPower SF Memory". Here you can make a backup of your existing mapping.map and flash.bin files and write new bin/map files to the cart.
+To flash something new you need to go to the "Flash Menu" under "NPower SF Memory". Here you should make a backup of your existing mapping.map and flash.bin files and then write new bin/map files to the cart.
 You can get the bin/map files either from another NP cart or you can create those files with the SF Memory Binary Maker: https://github.com/moldov/SF-Memory-Binary-Maker
 
 SF Memory Binary Maker needs the first 512KB of your original 4MB NP flash dump in a file named menu.sfc that needs to be copied next its .exe. 
