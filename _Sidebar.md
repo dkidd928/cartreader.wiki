@@ -32,7 +32,6 @@
 
 # NES and Famicom  
 [[Dumping NES Games]]   
-[[Dumping Famicom Games]]  
 
 # Game Boy    
 [[Reading a Game Boy rom]]   
