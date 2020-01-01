@@ -26,7 +26,7 @@
 
 # Super Nintendo   
 [[Dumping SA1 cartridges]]   
-[[Reflashing NP carts]] 
+[[Reflashing NP carts]]   
 [[Reflashing SNES Repros]]  
 [[Reflashing BS-X 8M carts]] 
 
