@@ -63,7 +63,6 @@ Power Supply
 - Soldering a 470uF capacitor to the two wires coming from the Arduino can solve a lot of power-related issues.       
 
 SD Card  
-- microSD cards seem to be a lot slower than old full-size SD cards.  
 - There are SD modules out there that are missing the voltage level converter.    
 - I have a 128GB Kingston mSD card that always gets stuck at the beginning of writing a flashrom, not sure if there is a partition size limit or maybe some SD cards are just incompatible with the Arduino SD Fat library.          
 
