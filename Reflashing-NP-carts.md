@@ -17,3 +17,5 @@ If you don't want to use the Binary Maker you can also just flash the hi/lorom m
 In any case you should end up with a 512B map and 4MB bin file, rename both so their filenames are very short and without any special characters and copy them to the SD card. Then write the new flash and mapping files.
 
 [![](https://dl.dropboxusercontent.com/s/1byktldhe506jmi/reflashnp.jpg?dl=1)](https://www.youtube.com/watch?v=Net09zG1Y9Y) 
+
+In case you can't unlock your NP cart try this [stand-alone NP sketch for troubleshooting](https://github.com/sanni/cartreader/tree/ffc3e77dd4faf15612fc7435e824d1076fd145b6/extras/npwriter).
