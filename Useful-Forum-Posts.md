@@ -1,8 +1,5 @@
 This is a collection of informative posts from the Arduino forum.     
 
-Detailed PIC programming guide:     
-http://forum.arduino.cc/index.php?topic=158974.msg3933613#msg3933613     
-
 Tips & Tricks:     
 http://forum.arduino.cc/index.php?topic=158974.msg3972523#msg3972523     
 
