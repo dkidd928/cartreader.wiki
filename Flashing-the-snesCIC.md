@@ -2,7 +2,7 @@ The PIC12F629 needs to be flashed with the [snesCIC](https://github.com/mrehkopf
 
 - The easiest way would be to buy the PIC12F629 from http://www.buyicnow.com/it.php?i=114 (SOIC8 variant) and send them the snescic-lock-resync.hex file via email to buyicnow@gmail.com and ask them to flash the chip for you.    
 
-- If you want to flash the PIC yourself you can buy a [PICkit3](https://www.ebay.com/itm/123877722574) or a similar programmer like the TL866 and an [SOIC 8 adapter](https://www.ebay.com/itm/1PCS-SOIC8-SOP8-to-DIP8-EZ-Programmer-Adapter-Socket-Converter-module-wide150mil/222122979750) from eBay to flash the PIC12F629. More info in this [forum post](https://forum.arduino.cc/index.php?topic=158974.msg4392425#msg4392425).      
+- If you want to flash the PIC yourself you can buy a [PICkit3](https://www.ebay.com/itm/123877722574) or a similar programmer like the TL866 and an [SOIC 8 adapter](https://www.ebay.com/itm/1PCS-SOIC8-SOP8-to-DIP8-EZ-Programmer-Adapter-Socket-Converter-module-wide150mil/222122979750) from eBay to flash the PIC12F629. More info in [this](https://forum.arduino.cc/index.php?topic=158974.msg4465260#msg4465260) and [this](https://forum.arduino.cc/index.php?topic=158974.msg4392425#msg4392425) forum post.      
 
 ![image](https://dl.dropboxusercontent.com/s/odla90ty5dgz15t/pickittt.jpg?dl=1)   
 Pin 6 of the Pickit is not connected to anything.    
