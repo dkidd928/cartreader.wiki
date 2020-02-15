@@ -19,7 +19,7 @@
 [[Adding an ISP port]]  
 
 # Nintendo 64   
-[[Read and Write Flashram Saves]]   
+[[Read N64 cartridge]]   
 [[Reading a Controller Pak]]   
 [[Reflashing the N64 Repro]]   
 [[Reflashing a Gameshark]]
