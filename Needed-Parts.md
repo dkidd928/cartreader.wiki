@@ -12,7 +12,7 @@ In case something is out of stock at LCSC you can have a look at the "Parts list
 ## Arduino modules:   
 **Arduino Mega 2560:** https://www.aliexpress.com/item/32517341214.html      
 **microSD Module(can be converted to full-size SD using [the optional SD PCB](https://github.com/sanni/cartreader/raw/master/pcb/sd_adapter.zip) if needed):** http://www.ebay.com/itm/Micro-SD-Storage-Board-Mciro-SD-TF-Card-Memory-Shield-Module-SPI-For-Arduino-/261720518170?   
-**OLED display(cart reader can work without a display using Serial Monitor too):** http://www.aliexpress.com/item/1pcs-0-96-white-0-96-inch-OLED-module-New-128X64-OLED-LCD-LED-Display-Module/32640136921.html   
+**0.96" 4 pin IIC OLED display(cart reader can work without a display using Serial Monitor too):** https://www.aliexpress.com/item/32639731302.html   
 **SI5351A I2C Clock Generator(only needed for some special SNES carts):** https://www.ebay.com/itm/273961342468   
 Total: $16  
 
@@ -57,7 +57,7 @@ If you buy parts for 10 Cart Readers at once you only pay ~$280 which brings the
 | Arduino | Arduino Mega | 1 | 1 | 10x | $89.20 | https://www.aliexpress.com/item/Mega-2560-CH340G-ATmega2560-16AU-Compatible-for-Arduino-Mega-2560/32517341214.html |  
 | Arduino | Clock Generator | 1 | 1 | 10x | $34.05 | https://www.aliexpress.com/item/DC-3V-5V-CJMCU-5351-Si5351A-Si5351-I2C-Clock-Generator-Breakout-Board-Module-Signal-Generator-Clock/32960745386.html |  
 | Arduino | micro SD Module | 1 | 1 | 10x | $3.60 | https://www.aliexpress.com/item/Micro-SD-card-mini-TF-card-reader-module-SPI-interfaces-with-level-converter-chip/1000001126725.html |  
-| Arduino | OLED | 1 | 1 | 10x | $22.55 | https://www.aliexpress.com/item/Free-Shipping-White-Blue-Whiteand-Blue-color-0-96-inch-128X64-OLED-Display-Module-For-arduino/32713614136.html |  
+| Arduino | 0.96" 4-pin OLED | 1 | 1 | 10x | $22.55 | https://www.aliexpress.com/item/32639731302.html |  
 | Cart slot | GBA cart slot | 10 | 1 | 1x | $14.67 | https://www.aliexpress.com/item/10PCS-For-Nintendo-DS-NDS-Game-Cartridge-Card-Reader-Slot-2-Repair-Part-For-GBA/32679616019.html |  
 | Cart slot | MD cart slot | 10 | 1 | 1x | $18.32 | https://www.aliexpress.com/item/10pcs-Replacement-64-Pin-Connector-Game-Cartridge-Card-Slot-for-SEGA-Genesis-for-Mega-Drive-Clone/32818505280.html |  
 | Cart slot | N64 Controller Extension | 10 | 1 | 10x | $14.90 | https://www.aliexpress.com/item/Data-NEW-Best-Price-6-Feet-Durable-Extended-Extension-Cable-Cord-for-Nintendo-64-N64-Controller/32908171331.html |  
