@@ -1,4 +1,4 @@
-To read Nintendo/Famicom cartridges you need the NES(or Famicom) to SNES adapter PCB and have the configuration switches set like so:  
+To read Nintendo/Famicom cartridges you need the [NES(or Famicom) to SNES adapter PCB](https://github.com/sanni/cartreader/tree/master/pcb/adapters) and have the configuration switches set like so:  
 
 ![](https://dl.dropboxusercontent.com/s/5np6jvcv7x6ilvl/flash_jumper.jpg?dl=1)     
 
