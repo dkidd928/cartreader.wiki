@@ -1,5 +1,8 @@
 This is a list of issues I have encountered so far.
 
+Old single-button version of Cart Reader    
+- If updating to the newest code you need to comment out #define enable_Button2 in Cart_Reader.ino    
+
 Arduino Mega 2560  
 - If the Arduino resets in 3.3V mode replace the 22uF tantalum on the Cart Reader PCB with a 47uF electrolytic capacitor.       
 - The Arduino resets if it receives certain signals over USB. For example, if you unplug a USB stick the Arduino might reset. 
