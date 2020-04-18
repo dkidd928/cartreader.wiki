@@ -1,3 +1,5 @@
+**INFO:** This list was made before the recent postage increase for stuff from China. Therefore the prices shown here are not valid anymore.
+
 ![image](https://dl.dropboxusercontent.com/s/gd748qjj1u6p8pz/blue.jpg?dl=1) 
 
 # Parts list for building a single Cart Reader
