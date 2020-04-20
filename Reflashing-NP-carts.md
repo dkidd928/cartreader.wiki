@@ -19,3 +19,4 @@ In any case you should end up with a 512B map and 4MB bin file, rename both so t
 [![](https://dl.dropboxusercontent.com/s/1byktldhe506jmi/reflashnp.jpg?dl=1)](https://www.youtube.com/watch?v=Net09zG1Y9Y) 
 
 In case you can't unlock your NP cart try this [stand-alone NP sketch for troubleshooting](https://github.com/sanni/cartreader/tree/ffc3e77dd4faf15612fc7435e824d1076fd145b6/extras/npwriter).
+You can also install a 470uF capacitor to improve the Cart Readers supply power and calibrate the Clock Generator like shown [here](https://forum.arduino.cc/index.php?topic=158974.msg4518921#msg4518921).   
