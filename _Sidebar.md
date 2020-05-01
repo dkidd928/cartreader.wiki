@@ -44,7 +44,6 @@
 
 # SEGA   
 [[Reading Mega Drive games]]   
-[[Mega Drives saves and Emus]]   
 [[Reading Master System games]]   
 
 # Flash- and Eproms   
