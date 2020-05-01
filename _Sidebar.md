@@ -25,7 +25,7 @@
 [[Reflashing a Gameshark]]
 
 # Super Nintendo   
-[[Dumping SA1 cartridges]]   
+[[Reading SNES carts]]   
 [[Reflashing NP carts]]   
 [[Reflashing SNES Repros]]  
 [[Reflashing BS-X 8M carts]] 
