@@ -31,7 +31,7 @@ Upload the file [cartreader.zip](https://github.com/sanni/cartreader/raw/master/
 Total: $2 (if it's your first time ordering from JLCPCB you get free shipping)    
 
 ## 3D printed parts:
-Upload the [combined STL file](https://github.com/sanni/cartreader/blob/master/case/combined_no_tabs.stl) to a 3d printer service like [Craftcloud3d](https://www.craftcloud3d.com/), select mm as units and PLA as material or print the [separate parts](https://github.com/sanni/cartreader/tree/master/case) yourself.     
+Upload the [combined STL file](https://github.com/sanni/cartreader/blob/master/case/combined.stl) to a 3d printer service like [Craftcloud3d](https://www.craftcloud3d.com/), select mm as units and PLA as material or print the [separate parts](https://github.com/sanni/cartreader/tree/master/case) yourself.     
 Total: $14 (or free if you know someone with a 3D printer)
 
 ## Screws:   
