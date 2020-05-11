@@ -3,7 +3,7 @@
 ![image](https://dl.dropboxusercontent.com/s/gd748qjj1u6p8pz/blue.jpg?dl=1) 
 
 # Parts list for building a single Cart Reader
-Total Cost: ~$51-$64 depending on access to a 3d printer   
+Total Cost: ~$64 
 
 ## Electronic components:    
 Download [this excel file](https://www.dropbox.com/s/pzq9ccqypj1s9x5/LCSC_COM_BOM.xlsx?dl=1) and upload it [to lcsc.com](https://lcsc.com/user/bom), then click on the blue add-to-cart button.     
@@ -13,7 +13,7 @@ In case something is out of stock at LCSC you can have a look at the "Parts list
 
 ## Arduino modules:   
 **Arduino Mega 2560:** https://www.aliexpress.com/item/32517341214.html      
-**microSD Module(can be converted to full-size SD using [the optional SD PCB](https://github.com/sanni/cartreader/raw/master/pcb/sd_adapter.zip) if needed):** http://www.ebay.com/itm/Micro-SD-Storage-Board-Mciro-SD-TF-Card-Memory-Shield-Module-SPI-For-Arduino-/261720518170?   
+**microSD Module:** http://www.ebay.com/itm/Micro-SD-Storage-Board-Mciro-SD-TF-Card-Memory-Shield-Module-SPI-For-Arduino-/261720518170?   
 **0.96" 4 pin IIC OLED display(cart reader can work without a display using Serial Monitor too):** https://www.aliexpress.com/item/32639731302.html   
 **SI5351A I2C Clock Generator(only needed for some special SNES carts):** https://www.ebay.com/itm/273961342468   
 Total: $16  
