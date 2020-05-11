@@ -1,7 +1,7 @@
 ![image](https://dl.dropboxusercontent.com/s/gd748qjj1u6p8pz/blue.jpg?dl=1) 
 
 # Parts list for building a single Cart Reader
-Total Cost: ~$68 
+Total Cost: ~$50-$68 (depending on access to 3d printer)
 
 ## Electronic components:    
 Download [this excel file](https://www.dropbox.com/s/pzq9ccqypj1s9x5/LCSC_COM_BOM.xlsx?dl=1) and upload it [to lcsc.com](https://lcsc.com/user/bom), then click on the blue add-to-cart button.     
