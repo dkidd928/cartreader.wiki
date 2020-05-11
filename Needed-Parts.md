@@ -35,9 +35,7 @@ Upload the [combined STL file](https://github.com/sanni/cartreader/blob/master/c
 Total: $14 (or free if you know someone with a 3D printer)
 
 ## Screws:   
-five self-tapping M2x8 screws(eight for full enclosure): https://www.ebay.com/itm/153446789295 
-three M3x15 female spacers(not needed if you build the full enclosure or the backplate_simple): http://www.ebay.com/itm/161851888098   
-six M3x8 screws(not needed if you build the full enclosure or the backplate_simple): http://www.ebay.com/itm/172087163699   
+eight self-tapping M2x8 screws: https://www.ebay.com/itm/153446789295   
 five rubber feet: https://www.ebay.com/itm/192129706293    
 Total: $6.36 
  
@@ -67,9 +65,7 @@ If you buy parts for 10 Cart Readers at once you only pay ~$280 which brings the
 | Cart slot | SNES cart slot | 10 | 1 | 1x | $20.03 | https://www.aliexpress.com/item/for-SFC-SNES-Card-Slot-2-5mm-Interval/32628476315.html |  
 | Case | 3D Print | 1 | 1 | 10x | $6.00 | 130g PLA and 20h print time total for 10 sets. https://github.com/sanni/cartreader/blob/master/case/combined_no_tabs.stl 
 | Case | Rubber feet | 100 | 5 | 1x | $1.34 | https://www.ebay.com/itm/192129706293 |  
-| Case | M2x8 screw | 20 | 5 | 3x | $3 | https://www.ebay.com/itm/153446789295 |  
-| Case | M3*15 female spacer | 50 | 3 | 1x | $2.56 | https://www.ebay.com/itm/161851888098 |  
-| Case | M3x8 screw | 50 | 6 | 1x | $2.48 | https://www.ebay.com/itm/172087163699 |  
+| Case | M2x8 screw | 20 | 8 | 4x | $4 | https://www.ebay.com/itm/153446789295 |    
 | Electronics | 100nF capacitor | 100 | 1 | 1x | $1.09 | https://www.ebay.com/itm/252695909535 |  
 | Electronics | 10K resistor | 100 | 2 | 1x | $0.99 | https://www.ebay.com/itm/351519727467 |  
 | Electronics | 1K resistor | 100 | 1 | 1x | $0.99 | https://www.ebay.com/itm/301723802475 |  
