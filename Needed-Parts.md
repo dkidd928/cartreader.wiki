@@ -1,43 +1,41 @@
-**INFO:** This list was made before the recent postage increase for stuff from China. Therefore the prices shown here are not valid anymore.
-
 ![image](https://dl.dropboxusercontent.com/s/gd748qjj1u6p8pz/blue.jpg?dl=1) 
 
 # Parts list for building a single Cart Reader
-Total Cost: ~$64 
+Total Cost: ~$68 
 
 ## Electronic components:    
 Download [this excel file](https://www.dropbox.com/s/pzq9ccqypj1s9x5/LCSC_COM_BOM.xlsx?dl=1) and upload it [to lcsc.com](https://lcsc.com/user/bom), then click on the blue add-to-cart button.     
-Total: $10 (new customers get a $4 coupon)    
+Total: $10 (new customers get a free shipping coupon during order)    
 
 In case something is out of stock at LCSC you can have a look at the "Parts list for building 10 Cart Readers" below.  
 
 ## Arduino modules:   
-**Arduino Mega 2560:** https://www.aliexpress.com/item/32517341214.html      
-**microSD Module:** http://www.ebay.com/itm/Micro-SD-Storage-Board-Mciro-SD-TF-Card-Memory-Shield-Module-SPI-For-Arduino-/261720518170?   
+**Arduino Mega 2560:** https://www.aliexpress.com/item/32864836449.html      
+**microSD Module:** https://www.ebay.com/itm/133302815469
 **0.96" 4 pin IIC OLED display(cart reader can work without a display using Serial Monitor too):** https://www.aliexpress.com/item/32639731302.html   
-**SI5351A I2C Clock Generator(only needed for some special SNES carts):** https://www.ebay.com/itm/273961342468   
+**SI5351A I2C Clock Generator(only needed for some special SNES carts):** https://www.ebay.com/itm/184185579840   
 Total: $16  
 
 ## Cartridge slots:    
-**GB/GBA Slot:** https://www.aliexpress.com/item/For-Nintendo-DS-NDSL-GBA-Game-Cartridge-Card-Reader-Slot-Repair-Part/32679592016.html    
-**N64 Slot:** https://www.aliexpress.com/item/32871023348.html    
-**SNES Slot:**  https://www.aliexpress.com/item/62-Pin-2-5mm-Interval-Game-Cartridge-Slot-for-S-F-C-for-SNES-Console/32914744213.html?​      
-**SEGA Mega Drive slot:** https://www.aliexpress.com/item/Thermostability-high-quality-64-Pin-connector-card-slot-for-For-SEGA-MEGA-DRIVE-MD-Genesis-game/32843805280.html or https://www.aliexpress.com/item/Replacement-64-Pin-Game-Cartridge-Slot-with-ear-for-SEGA-Genesis-Clone-Console/32952082207.html    
-**N64 controller extension cable:** https://www.aliexpress.com/item/New-6FT-Controller-Extension-Cable-Cord-for-Nintendo-N64-NI5L/32599753298.html    
-Total: $13   
+**GB/GBA Slot:** https://www.aliexpress.com/item/4000290191316.html  
+**N64 Slot:** https://www.aliexpress.com/item/33002915153.html    
+**SNES Slot:** https://www.aliexpress.com/item/32914744213.html      
+**SEGA Mega Drive slot:** https://www.aliexpress.com/item/32952082207.html  
+**N64 controller extension cable:** https://www.aliexpress.com/item/4000211450286.html   
+Total: $18 (try to ask seller to combine shipping)   
 
 ## Cart Reader PCB:  
 Upload the file [cartreader.zip](https://github.com/sanni/cartreader/raw/master/pcb/cartreader.zip) to a PCB manufacturer like [JLCPCB](https://jlcpcb.com/quote). [Default settings](https://www.dropbox.com/s/06dnus50ikmsmya/pcb16.jpg?dl=0) are fine, just select the color you prefer.   
-Total: $2 (if it's your first time ordering from JLCPCB you get free shipping)    
+Total: $2 (if it's your first time ordering from JLCPCB you get [free shipping](https://jlcpcb.com/cheapest-PCB-way))    
 
 ## 3D printed parts:
 Upload the [combined STL file](https://github.com/sanni/cartreader/blob/master/case/combined.stl) to a 3d printer service like [Craftcloud3d](https://www.craftcloud3d.com/), select mm as units and PLA as material or print the [separate parts](https://github.com/sanni/cartreader/tree/master/case) yourself.     
-Total: $14 (or free if you know someone with a 3D printer)
+Total: $18 (or $1 if you got a 3d printer)
 
 ## Screws:   
 eight self-tapping M2x8 screws: https://www.ebay.com/itm/153446789295   
 five rubber feet: https://www.ebay.com/itm/192129706293    
-Total: $6.36 
+Total: $3.30 
  
 ## Misc items:  
 Two wires(~AWG24) to solder the Arduino to the Cart Reader PCB     
