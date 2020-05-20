@@ -10,7 +10,7 @@ Total: $10 (new customers get a free shipping coupon during order)
 In case something is out of stock at LCSC you can have a look at the "Parts list for building 10 Cart Readers" below.  
 
 ## Arduino modules:   
-**Arduino Mega 2560:** https://www.aliexpress.com/item/32864836449.html      
+**Arduino Mega 2560:** https://www.aliexpress.com/item/32517341214.html      
 **microSD Module:** https://www.ebay.com/itm/133302815469    
 **0.96" 4 pin IIC OLED display(cart reader can work without a display using Serial Monitor too):** https://www.aliexpress.com/item/32639731302.html   
 **SI5351A I2C Clock Generator(only needed for some special SNES carts):** https://www.ebay.com/itm/184185579840   
