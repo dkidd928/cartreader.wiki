@@ -14,28 +14,33 @@ Be careful the 22uF tantalum capacitor(positive side is marked with a line and f
 #### 3) Solder the GBA slot, the switches, the male pin-headers and the female pin-headers for the clock generator and for the mSD and/or full-size SD module.    
 ![image](https://dl.dropboxusercontent.com/s/yl97fuhrrlc6qup/3.png?dl=1)   
 
-#### 4) Place the SNES spacer underneath the SNES slot and solder it together with the Mega Drive slot and N64 slot. The SNES spacer raises the SNES slot a little so that you don't have to trim the pins of the SNES slot, but it's optional. Next solder the two pushbuttons. Be careful not to short the pins of the buttons to the metal casing, which can easily happen if you use too much solder.    
+#### 4) Place the SNES spacer underneath the SNES slot and solder it together with the Mega Drive slot and N64 slot. Next solder the two pushbuttons.     
+The SNES spacer raises the SNES slot a little so that you don't have to trim the pins of the SNES slot, but it's optional.
+Be careful not to short the pins of the buttons to the metal casing, which can easily happen if you use too much solder.    
 ![image](https://dl.dropboxusercontent.com/s/jkxocrokzlb6l33/4.png?dl=1)   
 
 #### 5) Solder OLED and configure the two OLED solder jumpers depending on whether [pin 1 of the OLED is GND or VCC.](https://dl.dropboxusercontent.com/s/1lpkaau5pjib50o/oledtype.jpg?dl=0)    
 ![image](https://dl.dropboxusercontent.com/s/upuiektapg3g9vo/5.png?dl=1)   
 ![image](https://dl.dropboxusercontent.com/s/mftvmhs1y0o9hxg/oledconfig.jpg?dl=1)   
 
-#### 6) Install the SD spacer using some double-sided sticky tape or hot glue and solder the legs of the LED as shown, be careful not to short anything. Red, green and blue are negative pins. The longer leg of the LED is positive. The positive pin is marked on the PCB with a circle around the hole.      
+#### 6) Install the SD spacer using some double-sided sticky tape or hot glue and solder the legs of the LED as shown, be careful not to short anything.     
+Red, green and blue are negative pins. The longer leg of the LED is positive. The positive pin is marked on the PCB with a circle around the hole.      
 ![image](https://dl.dropboxusercontent.com/s/d7zlxckfm56xcf7/6.png?dl=1)   
 
 #### 7) Solder N64 controller plug.    
 ![image](https://dl.dropboxusercontent.com/s/vcujne7fzmb6r2v/7.png?dl=1)   
 
-#### 8) Install the Adafruit Clock Generator and the SD module of your choice, both the microSD module and the full-size module have their own connector. Be sure to solder the pin header to the Clock Generator the right way. The 0, 1, 2 etc. markings on the clock gen PCB need to align with the CLK0, CLK1, CLK2 print on the Cart Reader PCB.     
+#### 8) Install the Adafruit Clock Generator and the SD module of your choice.    
+Both the microSD module and the full-size module have their own connector. Be sure to solder the pin header to the Clock Generator the right way. The 0, 1, 2 etc. markings on the clock gen PCB need to align with the CLK0, CLK1, CLK2 print on the Cart Reader PCB.     
 ![image](https://dl.dropboxusercontent.com/s/ehbay8k0ff79gdu/82.png?dl=1)   
 
 ![image](https://dl.dropboxusercontent.com/s/3mnnb0802d4k4j5/8.png?dl=1)   
 
-#### 9) Solder a wire to connect the Arduino to the Cart Reader shield. In the video I add a 47uF capacitor here but a bigger 470uF soldered sideways is strongly recommended for SNES SA-1 carts.  
+#### 9) Solder a wire to connect the Arduino to the Cart Reader shield.    
+In the video I add a 47uF capacitor here but a bigger 470uF soldered sideways is strongly recommended for SNES SA-1 carts. You can desolder the barrel plug connector if you need more space for the capacitor.  
 ![image](https://dl.dropboxusercontent.com/s/7p3ienmtzifvnny/9.png?dl=1)   
 
-#### 10) Plug-in the Arduino and screw the 15mm M3 spacers in place.   
+#### 10) Plug-in the Arduino.   
 ![image](https://dl.dropboxusercontent.com/s/8hotst37hquqsnm/10.png?dl=1)   
 
 #### 11) Screw the backplate and sidewall in place.   
