@@ -14,8 +14,7 @@ Be careful the 22uF tantalum capacitor(positive side is marked with a line and f
 #### 3) Solder the GBA slot, the switches, the male pin-headers and the female pin-headers for the clock generator and for the mSD and/or full-size SD module.    
 ![image](https://dl.dropboxusercontent.com/s/yl97fuhrrlc6qup/3.png?dl=1)   
 
-#### 4) Place the SNES spacer underneath the SNES slot and solder it together with the Mega Drive slot and N64 slot. The SNES spacer raises the SNES slot a little so that you don't have to trim the pins of the SNES slot, but it's optional.     
-Next solder the two pushbuttons. Be careful not to short the pins of the buttons to the metal casing, which can easily happen if you use too much solder.    
+#### 4) Place the SNES spacer underneath the SNES slot and solder it together with the Mega Drive slot and N64 slot. The SNES spacer raises the SNES slot a little so that you don't have to trim the pins of the SNES slot, but it's optional. Next solder the two pushbuttons. Be careful not to short the pins of the buttons to the metal casing, which can easily happen if you use too much solder.    
 ![image](https://dl.dropboxusercontent.com/s/jkxocrokzlb6l33/4.png?dl=1)   
 
 #### 5) Solder OLED and configure the two OLED solder jumpers depending on whether [pin 1 of the OLED is GND or VCC.](https://dl.dropboxusercontent.com/s/1lpkaau5pjib50o/oledtype.jpg?dl=0)    
