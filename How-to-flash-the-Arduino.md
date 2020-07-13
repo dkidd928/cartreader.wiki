@@ -2,14 +2,14 @@ The Cart Reader's firmware is released as source code and needs to be compiled b
 Each Cart Reader release comes with a preconfigured and tested portable Arduino IDE tailored for that specific release which includes the Cart_Reader sketch as well as all the needed libraries and does not interfere with any previous Arduino installation. 
 
 ### To upload the firmware to the Cart Reader please follow these steps:    
-**0)** Plug your Arduino Mega into a USB port. If the Cart Reader is already fully assembled the ON/OFF switch needs to be set to ON.    
+**0)** Plug your Arduino Mega into a USB port. The ON/OFF switch needs to be set to ON and the 3V/5V switch to 5V.    
 
 **1)** Download and extract VX.X_Portable.zip from the [Releases](https://github.com/sanni/cartreader/releases) tab.   
 
 ![image](https://dl.dropboxusercontent.com/s/6s1fegtj00zocw5/portableardu.jpg?dl=1)  
 
 **2)** Install CH341 drivers if needed by running SETUP.exe in the "CH341 Drivers" folder.    
-After successful installation of the driver there should be a CH340 entry in the device manager(WIN+R devmgmt.msc). This will also tell you what COM Port you need to select later on.    
+After the successful installation of the driver, there should be a CH340 entry in the device manager(WIN+R devmgmt.msc). This will also tell you what COM Port you need to select later on.    
 
 ![image](https://dl.dropboxusercontent.com/s/97iunza5yhed48v/devicemanager.jpg?dl=1)  
 
@@ -21,7 +21,7 @@ After successful installation of the driver there should be a CH340 entry in the
 
 ![image](https://dl.dropboxusercontent.com/s/8h2odn3s2p44ock/portableardu3.jpg?dl=1)  
 
-**5)** Then Tools -> Port and select your Arduino. Also make sure the board is set to "Arduino/Genduino Mega or Mega 2560".   
+**5)** Then Tools -> Port and select your Arduino. Also, make sure the board is set to "Arduino/Genduino Mega or Mega 2560".   
 
 ![image](https://dl.dropboxusercontent.com/s/7o4wmh2rn4g2der/portableardu4.jpg?dl=1)  
 
