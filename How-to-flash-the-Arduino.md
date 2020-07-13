@@ -13,7 +13,7 @@ After successful installation of the driver there should be a CH340 entry in the
 
 ![image](https://dl.dropboxusercontent.com/s/97iunza5yhed48v/devicemanager.jpg?dl=1)  
 
-**3)** Launch "arduino.exe" found in the "Arduino IDE Portable" folder you just extracted.     
+**3)** Launch "arduino.exe" found in the "Arduino IDE Portable" folder you just extracted(right-click "Run as administrator").     
   
 ![image](https://dl.dropboxusercontent.com/s/0tzlteob97jx76y/portableardu2.jpg?dl=1)  
 
@@ -29,5 +29,4 @@ After successful installation of the driver there should be a CH340 entry in the
 
 ![image](https://dl.dropboxusercontent.com/s/snc9gcm181xle6q/portableardu6.jpg?dl=1)  
 
-If you get an error message while compiling it could be that you don't have permission to write in a folder needed by the compiler itself like C:\Temp.
-In this case launch the Arduino IDE as Administrator and try again or download the Arduino installer: https://www.arduino.cc/en/Main/Software and then copy the two folders from "VX.X_Portable.zip\VX.X_Portable\Arduino IDE Portable\portable\sketchbook\" to "C:\Users\[yourusername]\Documents\Arduino" and launch the Arduino IDE from the newly created start menu entry. 
+**7)** As an alternative you can also download the Arduino installer: https://www.arduino.cc/en/Main/Software and then copy the two folders from "VX.X_Portable.zip\VX.X_Portable\Arduino IDE Portable\portable\sketchbook\" to "C:\Users\[yourusername]\Documents\Arduino" and launch the Arduino IDE from the newly created start menu entry. 
