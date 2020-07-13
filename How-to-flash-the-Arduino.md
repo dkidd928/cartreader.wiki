@@ -29,3 +29,5 @@ After successful installation of the driver there should be a CH340 entry in the
 
 ![image](https://dl.dropboxusercontent.com/s/snc9gcm181xle6q/portableardu6.jpg?dl=1)  
 
+If you get an error message while compiling it could be that you don't have permission to write in a folder needed by the compiler itself like C:\Temp.
+In this case launch the Arduino IDE as Administrator and try again or download the Arduino installer: https://www.arduino.cc/en/Main/Software and then copy the two folders from "VX.X_Portable.zip\VX.X_Portable\Arduino IDE Portable\portable\sketchbook\" to "C:\Users\[yourusername]\Documents\Arduino" and launch the Arduino IDE from the newly created start menu entry. 
