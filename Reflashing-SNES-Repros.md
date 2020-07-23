@@ -12,7 +12,7 @@ While writing a rom to the flashrom the led should blink constantly until the fl
 
 If you have a repro made out of a SHVC-1J3M or SHVC-1A3M PCB and a 29F016, 29F032 or 29F033 flashrom you can easily reflash it without desoldering the flashrom. For example when there has been an update to the translation patch.
 
-For this you need to disconnect the flashram's WE pin from VCC by removing the solder jumper and then connect the flashram WE pin to sram's WR pin. Now double check that the WE solder bridge is not closed.
+For this you need to disconnect the flashram's WE pin from VCC by removing the solder jumper and then connect the flashram WE pin to sram's WR pin. Now double check that the WE solder bridge is not closed and flash the chip like explained above.
 
 ![](https://dl.dropboxusercontent.com/s/xlesytl2sy6qbbk/29F032flashing.jpg?dl=1)  
 
