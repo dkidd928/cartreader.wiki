@@ -31,10 +31,9 @@ Red, green and blue are negative pins. The longer leg of the LED is positive. Th
 ![image](https://dl.dropboxusercontent.com/s/vcujne7fzmb6r2v/7.png?dl=1)   
 
 #### 8) Install the Adafruit Clock Generator and the SD module of your choice.    
-Both the microSD module and the full-size module have their own connector. Be sure to solder the pin header to the Clock Generator the right way. The 0, 1, 2 etc. markings on the clock gen PCB need to align with the CLK0, CLK1, CLK2 print on the Cart Reader PCB.     
+You have to either desolder or bend and trim the pins of the microSD module before plugging it into the 6-pin connector.    
+Be sure to solder the pin header to the Clock Generator the right way. The 0, 1, 2 etc. markings on the clock gen PCB need to align with the CLK0, CLK1, CLK2 print on the Cart Reader PCB.     
 ![image](https://dl.dropboxusercontent.com/s/ehbay8k0ff79gdu/82.png?dl=1)   
-
-![image](https://dl.dropboxusercontent.com/s/3mnnb0802d4k4j5/8.png?dl=1)   
 
 #### 9) Solder a wire to connect the Arduino to the Cart Reader shield.    
 In the video I add a 47uF capacitor here but a bigger 470uF soldered sideways is strongly recommended for SNES SA-1 carts. You can desolder the barrel plug connector if you need more space for the capacitor.  
