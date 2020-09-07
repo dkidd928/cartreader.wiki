@@ -64,7 +64,7 @@ If you buy parts for 10 Cart Readers at once you only pay ~$280 which brings the
 | Case | 3D Print | 1 | 1 | 10x | $6.00 | 130g PLA and 20h print time total for 10 sets. https://github.com/sanni/cartreader/blob/master/case/combined_no_tabs.stl 
 | Case | Rubber feet | 100 | 5 | 1x | $1.34 | https://www.ebay.com/itm/192129706293 |  
 | Case | M2x8 screw | 20 | 8 | 4x | $4 | https://www.ebay.com/itm/153446789295 |    
-| Electronics | 100nF capacitor | 100 | 1 | 1x | $1.09 | https://www.ebay.com/itm/252695909535 |  
+| Electronics | 100nF capacitor | 100 | 1 | 1x | $1.09 | https://www.ebay.com/itm/252743416585 |  
 | Electronics | 10K resistor | 100 | 2 | 1x | $0.99 | https://www.ebay.com/itm/351519727467 |  
 | Electronics | 1K resistor | 100 | 1 | 1x | $0.99 | https://www.ebay.com/itm/301723802475 |  
 | Electronics | 1x40 male pinheader | 20 | 3 | 2x | $2.88 | https://www.ebay.com/itm/351496412657 |  
