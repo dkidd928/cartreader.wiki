@@ -33,7 +33,7 @@ Upload the [combined STL file](https://github.com/sanni/cartreader/blob/master/c
 Total: $18 (or $1 if you got a 3d printer)
 
 ## Screws:   
-eight self-tapping M2x8 screws: https://www.ebay.com/itm/153446789295   
+eight self-tapping M2x8 screws: https://www.ebay.com/itm/153446637938   
 five rubber feet: https://www.ebay.com/itm/192129706293    
 Total: $3.30 
  
