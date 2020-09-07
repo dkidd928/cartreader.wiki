@@ -13,7 +13,7 @@ In case something is out of stock at LCSC you can have a look at the "Parts list
 **Arduino Mega 2560:** https://www.aliexpress.com/item/32517341214.html      
 **microSD Module:** https://www.aliexpress.com/item/1000001126725.html   
 **0.96" 4 pin IIC OLED display(cart reader can work without a display using Serial Monitor too):** https://www.aliexpress.com/item/32639731302.html   
-**SI5351A I2C Clock Generator(only needed for some special SNES carts):** https://www.ebay.com/itm/184185579840   
+**SI5351A I2C Clock Generator(only needed for some special SNES carts):** https://www.aliexpress.com/item/33050011854.html   
 Total: $16  
 
 ## Cartridge slots:    
