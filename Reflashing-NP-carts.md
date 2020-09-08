@@ -14,9 +14,38 @@ SF Memory Binary Maker needs the first 512KB of your original 4MB NP flash dump 
 
 If you don't want to use the Binary Maker you can also just flash the hi/lorom map from [here](https://github.com/sanni/cartreader/tree/master/sd) and then just directly flash one single rom (up to 4MB).    
 
+There is a bug with hirom games where the Binary Maker can't find the header data. You can circumvent this by adding a message box to manually select the initial value of Data.Position in Processing.cs and [recompiling the exe](https://www.dropbox.com/s/9al1jir6hf637lm/SF%20Memory%20Binary%20Maker.zip?dl=1).
+
+`using System;`    
+`using System.Collections;`    
+`using System.Collections.Generic;`    
+`using System.IO;`    
+`using System.Linq;`    
+`using System.Text;`    
+`using System.Windows.Forms;`    
+`namespace SF_Memory`    
+`{`    
+`public static class Processing`    
+`{`    
+`public static ROM ParseROM(MemoryStream Data, String File = null)`    
+`{`    
+`ROM Output = new ROM();`    
+`Output.ROMFileSize = Data.Length;`    
+`DialogResult dialogResult = MessageBox.Show("Press yes for hiROM and no for loROM", "Select ROM type", MessageBoxButtons.YesNo);`    
+`if (dialogResult == DialogResult.Yes)`    
+`{`    
+`Data.Position = 0xFFD5;`    
+`}`    
+`else if (dialogResult == DialogResult.No)`    
+`{`    
+`Data.Position = 0x7FD5;`    
+`}`    
+`Output.CartridgeType = (byte)Data.ReadByte();`    
+
 In any case you should end up with a 512B map and 4MB bin file, rename both so their filenames are very short and without any special characters and copy them to the SD card. Then write the new flash and mapping files.
 
 [![](https://dl.dropboxusercontent.com/s/1byktldhe506jmi/reflashnp.jpg?dl=1)](https://www.youtube.com/watch?v=Net09zG1Y9Y) 
 
-In case you can't unlock your NP cart try this [stand-alone NP sketch for troubleshooting](https://github.com/sanni/cartreader/tree/ffc3e77dd4faf15612fc7435e824d1076fd145b6/extras/npwriter).
+In case you can't unlock your NP cart or do not have the clock generator installed you can try this [stand-alone NP sketch for troubleshooting](https://github.com/sanni/cartreader/tree/ffc3e77dd4faf15612fc7435e824d1076fd145b6/extras/npwriter).
 You can also install a 470uF capacitor to improve the Cart Readers supply power and calibrate the Clock Generator like shown [here](https://forum.arduino.cc/index.php?topic=158974.msg4518921#msg4518921).   
+
