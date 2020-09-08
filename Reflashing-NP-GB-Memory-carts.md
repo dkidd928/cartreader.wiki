@@ -6,7 +6,7 @@ Set the config switches like this:
  
 Next plug the GB Memory cartridge into the GB/GBA slot of the cartridge reader. Now you need to read the original content from the GB Memory cart to the sd card, both the flash that contains the menu and the mapping file. You'll find the Nintendo Power GB Memory menu under the Game Boy submenu.
 
-Use the [GB Memory Binary Maker](https://github.com/Infinest/GB-Memory-Binary-Maker) by Infinest to combine multiple roms and the menu you dumped earlier into a bin and map file that can be flashed back to the GM Memory cart.
+You can use the [GB Memory Binary Maker](https://github.com/Infinest/GB-Memory-Binary-Maker) or the [Game Boy Nintendo Power ROM Builder](https://orangeglo.github.io/gbnp/) to combine multiple roms and the menu you dumped earlier into a bin and map file that can be flashed back to the GM Memory cart.
 
 ![N|Solid](https://i.imgur.com/f7v7qtc.png)
 
