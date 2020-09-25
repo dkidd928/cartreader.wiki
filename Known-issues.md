@@ -8,6 +8,9 @@ Arduino Mega 2560
 - The Arduino resets if it receives certain signals over USB. For example, if you unplug a USB stick the Arduino might reset. 
 - Some Arduinos need the brownout detection disabled to function with the switch set to 3.3V. To do this flash the Arduino using something like an [USBASP](https://www.ebay.com/itm/10-Pin-Convert-to-Standard-6-Pin-Adapter-Board-USBASP-USBISP-AVR-Programmer-USB/311565595115), [the libusbK driver](https://zadig.akeo.ie/) and this avrdude command: _"C:\Program Files (x86)\Arduino\hardware\tools\avr\bin\avrdude.exe" -C "C:\Program Files (x86)\Arduino\hardware\tools\avr\etc\avrdude.conf" -c usbasp -p atmega2560 -U efuse:w:0xFF:m_     
 
+OLED Module    
+- there have been reports of incompatible OLED screens with an 0x78 ID printed on the back.    
+
 Battery Module    
 - After plugging in the battery into the battery module you first need to plug in a USB power source at least once or it won't turn on.     
 - Sometimes the battery module might not supply enough current for more power-hungry applications and you will have to plug in a USB power source.     
