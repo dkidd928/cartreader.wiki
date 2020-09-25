@@ -9,7 +9,7 @@ Arduino Mega 2560
 - Some Arduinos need the brownout detection disabled to function with the switch set to 3.3V. To do this flash the Arduino using something like an [USBASP](https://www.ebay.com/itm/10-Pin-Convert-to-Standard-6-Pin-Adapter-Board-USBASP-USBISP-AVR-Programmer-USB/311565595115), [the libusbK driver](https://zadig.akeo.ie/) and this avrdude command: _"C:\Program Files (x86)\Arduino\hardware\tools\avr\bin\avrdude.exe" -C "C:\Program Files (x86)\Arduino\hardware\tools\avr\etc\avrdude.conf" -c usbasp -p atmega2560 -U efuse:w:0xFF:m_     
 
 OLED Module    
-- there have been reports of incompatible OLED screens with an 0x78 ID printed on the back.    
+- there have been reports of OLED screens with an 0x78 or 0x7B ID printed on the back while their real ID is still 0x3C.    
 
 Battery Module    
 - After plugging in the battery into the battery module you first need to plug in a USB power source at least once or it won't turn on.     
