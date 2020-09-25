@@ -53,6 +53,7 @@ N64
 - If you read-out a flashram save game you need to power cycle the cartridge reader before you can do a write operation.   
 - Sometimes reading/writing eeprom saves needs two tries before it succeeds.   
 - I was not able to get an N64 dev cart for a reasonable price so there is no support dumping them.   
+- Flashing of Chinese N64 repros with MSP55LV512 and MSP55LV100S chips seems to be broken.     
 
 NES   
 - so far only official mappers are supported, if you add another mapper by yourself please share the code with the rest of us.   
