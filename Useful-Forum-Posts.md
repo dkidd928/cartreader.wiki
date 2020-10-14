@@ -26,3 +26,6 @@ http://forum.arduino.cc/index.php?topic=158974.msg3695979#msg3695979
 
 Very nice portable SNES reader by skaman:     
 http://forum.arduino.cc/index.php?topic=158974.msg3822000#msg3822000     
+
+How to split a NP dump:    
+https://forum.arduino.cc/index.php?topic=158974.msg4764515#msg4764515    
