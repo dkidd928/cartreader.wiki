@@ -4,7 +4,7 @@
 [![](https://dl.dropboxusercontent.com/s/1ivtzp2swtemqn6/buildytprev.jpg?dl=1)](https://www.youtube.com/watch?v=EgYQeU0MP-U)
 
 #### 1) Now desolder the transistor and the 5V voltage regulator from the Arduino board.   
-These two parts need to be removed so that the Cart Reader can switch the Arduino between 5V and 3.3V. On the Robotdyn Arduino the transistor is located a little bit further to the right just below the CH340 chip.      
+These two parts need to be removed so that the Cart Reader can switch the Arduino between 5V and 3.3V. On the Robotdyn Arduino the transistor is located a little bit further to the right just below the CH340 chip. Don't skip this step, it's important.     
      
 ![image](https://dl.dropboxusercontent.com/s/38ad01xbej3k1rx/0.png?dl=1)   
 
