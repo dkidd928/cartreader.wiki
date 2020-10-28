@@ -60,7 +60,8 @@ N64
 - Flashing of Chinese N64 repros with MSP55LV512 and MSP55LV100S chips seems to be broken.     
 
 NES   
-- so far only official mappers are supported, if you add another mapper by yourself please share the code with the rest of us.   
+- so far only official mappers are supported, if you add another mapper by yourself please share the code with the rest of us.  
+- no iNES header will be added to the dumped ROM content, so the ROMs will not play in an emulator unless you manually add a iNES header with some PC program     
   
 Nintendo Power SF Memory 
 - Sometimes the cart reader fails to switch the NP cart into "hirom all" or game menu mode, simply power cycle and try again.  
