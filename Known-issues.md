@@ -46,6 +46,7 @@ Game Boy
 Game Boy Advance   
 - Sometimes games with EEPROM save don't dump correctly, the EEPROM shares pins with the maskROM so it could be a timing issue that needs to be resolved.   
 - The database for GBA ROM size and save type might have some errors, you can also use http://www.advanscene.com/ to find out the needed information.   
+- Some Chinese GBA repros can only be rewritten if the Cart Reader is switched to 5V    
 
 Game Cartridges   
 - make sure the edge connectors are clean and not corroded. A very light polish with Nevr-Dull and a cleaning with IPA can work wonders as even a little bit of dirt can have a negative influence on dumping.      
