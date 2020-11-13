@@ -9,7 +9,7 @@ You need to print the following parts for the full case:
 - [sidewall_tabs](https://github.com/sanni/cartreader/blob/master/case/sidewall_tabs.stl)   
 - [snes_spacer](https://github.com/sanni/cartreader/blob/master/case/snes_spacer.stl)   
 
-The case does not need any M3 screws nor standoffs but instead 8 [self-tapping M2x8 screws](https://www.ebay.com/itm/153446789295).   
+The case needs 8 [self-tapping M2x10 screws](https://www.ebay.com/itm/153446789295).   
 
 ![image](https://dl.dropboxusercontent.com/s/lzgrrkm5yfflll9/v17_case2.png?dl=1) 
 
