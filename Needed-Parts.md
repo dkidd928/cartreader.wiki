@@ -1,4 +1,5 @@
-_In addition to this list you can also find user submitted alternatives_ [_here_](https://github.com/sanni/cartreader/issues/57)
+_In addition to this list you can find user submitted alternatives_ [_here._](https://github.com/sanni/cartreader/issues/57)
+You can also use this link to share your preferred vendors.
 
 ![image](https://dl.dropboxusercontent.com/s/gd748qjj1u6p8pz/blue.jpg?dl=1) 
 
