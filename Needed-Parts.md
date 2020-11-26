@@ -42,7 +42,7 @@ Total: $3.30
  
 ## Misc items:  
 Two wires(~AWG24) to solder the Arduino to the Cart Reader PCB     
-An SD card formatted to Fat32 using [guiformat.exe](https://web.archive.org/web/20200930150014/http://www.ridgecrop.demon.co.uk/guiformat.exe).    
+A microSD card(up to 32GB) formatted to Fat32 using [guiformat.exe](https://web.archive.org/web/20200930150014/http://www.ridgecrop.demon.co.uk/guiformat.exe).    
 
 *You can leave out any part you don't need and the Cart Reader will still work since it's built fully modular. The only things you definitely need are the Arduino Mega, an SD card module and the slot for the cartridge you want to dump or the controller extension cable in case of the N64 Controller Pak.*    
 
