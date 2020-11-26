@@ -73,7 +73,6 @@ Power Supply
 
 SD Card  
 - The SD card needs to be formatted to FAT32, exFAT will not work. Use [guiformat.exe](https://web.archive.org/web/20200930150014/http://www.ridgecrop.demon.co.uk/guiformat.exe).    
-- There are SD modules out there that are missing the voltage level converter.    
 - 128GB black Kingston mSD card: always gets stuck at the beginning of writing a flashrom     
 - 64GB white/grey Sandisk Ultra mSD: shows only SD error     
 - 32GB white/grey Sandisk Ultra mSD: works perfectly    
