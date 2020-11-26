@@ -74,11 +74,12 @@ Power Supply
 SD Card  
 - The SD card needs to be formatted to FAT32, exFAT will not work. Use [guiformat.exe](https://web.archive.org/web/20200930150014/http://www.ridgecrop.demon.co.uk/guiformat.exe).    
 - There are SD modules out there that are missing the voltage level converter.    
-- 128GB Kingston mSD card: always gets stuck at the beginning of writing a flashrom     
-- 64GB Sandisk Ultra mSD: shows only SD error     
-- 32GB Sandisk Ultra mSD: works perfectly    
+- 128GB black Kingston mSD card: always gets stuck at the beginning of writing a flashrom     
+- 64GB white/grey Sandisk Ultra mSD: shows only SD error     
+- 32GB white/grey Sandisk Ultra mSD: works perfectly    
 - 8GB black Sandisk mSD: awkward pause before every operation    
 - 4GB blue Sandisk SD: works perfectly    
+- 4GB black Sandisk Ultra SD: works perfectly  
 
 Serial Monitor  
 - If you use the serial monitor it will still say "Press Button" but what you need to do is send a single random character through the serial monitor.  
