@@ -72,9 +72,9 @@ Power Supply
 - Soldering a 470uF capacitor to the two wires coming from the Arduino can solve a lot of power-related issues.       
 
 SD Card  
-- The SD card needs to be formatted to FAT32, exFAT will not work. Use [guiformat.exe](https://web.archive.org/web/20200930150014/http://www.ridgecrop.demon.co.uk/guiformat.exe).    
+- The SD card needs to be formatted to FAT32 with 16k allocation size, exFAT will not work. Use [guiformat.exe](https://web.archive.org/web/20200930150014/http://www.ridgecrop.demon.co.uk/guiformat.exe).    
 - 128GB black Kingston mSD card: always gets stuck at the beginning of writing a flashrom     
-- 64GB white/grey Sandisk Ultra mSD: shows only SD error     
+- 64GB white/grey Sandisk Ultra mSD: shows only SD error but works fine after changing allocation size to 16k     
 - 32GB white/grey Sandisk Ultra mSD: works perfectly    
 - 8GB black Sandisk mSD: awkward pause before every operation    
 - 4GB blue Sandisk SD: works perfectly    
