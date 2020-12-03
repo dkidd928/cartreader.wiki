@@ -8,6 +8,6 @@ The Cart Reader follows the no-intro standard and does not add any additional da
 
 https://github.com/dsedivec/inestool    
 https://greg-kennedy.com/wordpress/2012/05/30/ines-header-fixer/   
-http://bootgod.dyndns.org:7777/xml.php   
+https://nescartdb.com/
 
 [![](https://dl.dropboxusercontent.com/s/kwkdufqsi11kigd/dumpnesgame.jpg?dl=1)](https://www.youtube.com/watch?v=7PWq-x4hxgM) 
