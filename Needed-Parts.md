@@ -122,7 +122,7 @@ If you buy parts for 10 Cart Readers at once you only pay **~$280** which brings
 | Electronics | THT slide switch              | 50  | 5 | 1x  | $1.58  | [aliexpress.com][tht_sw]       |
 | PCB         | Cart Reader PCB               | 10  | 1 | 1x  | $9.41  | [jlcpcb.com/quote][jlcpcb]<br/>[...pcb/cartreader.zip][cr_pcb] |
 
-[discussion]:       <https://github.com/sanni/cartreader/discussions/58>
+[discussion]:       <.../discussions/58>
 [single_cr]:        <https://dl.dropboxusercontent.com/s/gd748qjj1u6p8pz/blue.jpg?dl=1>
 [lcsc_spreadsheet]: <https://www.dropbox.com/s/pzq9ccqypj1s9x5/LCSC_COM_BOM.xlsx?dl=1>
 [lcsc_bom]:         <https://lcsc.com/user/bom>
