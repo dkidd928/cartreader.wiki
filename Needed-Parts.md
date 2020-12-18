@@ -7,8 +7,8 @@ You can also use this link to share your preferred vendors.
 Total Cost: **~$50-$68** (depending on access to 3D printer)
 
 ## Electronic components:
-- Download [**this excel file**][lcsc_spreadsheet] and upload it [**to lcsc.com**][lcsc_bom], then click on the blue add-to-cart button.
-(**i**) **Note:** The **PIC12F629 microcontroller** from this spreadsheet needs to be [**flashed with the snesCIC**][flash_snescic] before soldering it to the Cart Reader PCB if you want to dump [**SA1 SNES games**][sa1_list].
+- Download [**this excel file**][lcsc_spreadsheet] and upload it [**to lcsc.com**][lcsc_bom], then click on the blue add-to-cart button.<br /><br />
+:information_source: **Note:** The **PIC12F629 microcontroller** from this spreadsheet needs to be [**flashed with the snesCIC**][flash_snescic] before soldering it to the Cart Reader PCB if you want to dump [**SA1 SNES games**][sa1_list].
 
 Total: **$10** (new customers get a free shipping coupon during order)
 
@@ -37,8 +37,8 @@ Total: **$18** (try to ask seller to combine shipping)
 Total: **$2.00** (if it's your first time ordering from JLCPCB you get [free shipping][jlcpcb_fs])
 
 ## 3D printed parts:
-- Upload the [combined STL file][combined] to a 3D printer service like [Craftcloud3d][cc3d], select **mm** as units and **PLA** as material or print the [separate parts][case] yourself.
-(**i**) **Note:** the combined STL file includes the necessary 3D printed parts for the bare bones build. If you are interested in an enclosure, check out the [**Adding an enclosure**][enclosure] Add-on page in the Wiki.
+- Upload the [combined STL file][combined] to a 3D printer service like [Craftcloud3d][cc3d], select **mm** as units and **PLA** as material or print the [separate parts][case] yourself.<br /><br />
+ℹ️ **Note:** the combined STL file includes the necessary 3D printed parts for the bare bones build. If you are interested in an enclosure, check out the [**Adding an enclosure**][enclosure] Add-on page in the Wiki.
 
 Total: **$18.00** (or **$1.00** if you have a 3D printer)
 
@@ -103,7 +103,7 @@ If you buy parts for 10 Cart Readers at once you only pay **~$280** which brings
 | Cart slot   | N64 Controller Extension      | 10  | 1 | 10x | $14.90 | [aliexpress.com][n64_con_ext]  |
 | Cart slot   | N64 cart slot                 | 10  | 1 | 1x  | $16.86 | [aliexpress.com][n64_slot]     |
 | Cart slot   | SNES cart slot                | 10  | 1 | 1x  | $20.03 | [aliexpress.com][snes_slot_10] |
-| Case        | 3D Print                      | 1   | 1 | 10x | $6.00  | 130g PLA and 20h print time total for 10 sets.<br/>[...case/combined_no_tabs.stl][3D_print]|
+| Case        | 3D Print                      | 1   | 1 | 10x | $6.00  | 130g PLA and 20h print time total for 10 sets.<br/>[...case/combined_no_tabs.stl][combined]|
 | Case        | Rubber feet                   | 100 | 5 | 1x  | $1.34  | [ebay.com][feet]               |
 | Case        | M2x10 screw                   | 20  | 8 | 4x  | $4.00  | [ebay.com][screws]             |
 | Electronics | 100nF capacitor               | 100 | 1 | 1x  | $1.09  | [ebay.com][100nF_cap]          |
@@ -122,11 +122,11 @@ If you buy parts for 10 Cart Readers at once you only pay **~$280** which brings
 | Electronics | THT slide switch              | 50  | 5 | 1x  | $1.58  | [aliexpress.com][tht_sw]       |
 | PCB         | Cart Reader PCB               | 10  | 1 | 1x  | $9.41  | [jlcpcb.com/quote][jlcpcb]<br/>[...pcb/cartreader.zip][cr_pcb] |
 
-[discussion]:       <.../discussions/58>
+[discussion]:       <../../discussions/58>
 [single_cr]:        <https://dl.dropboxusercontent.com/s/gd748qjj1u6p8pz/blue.jpg?dl=1>
 [lcsc_spreadsheet]: <https://www.dropbox.com/s/pzq9ccqypj1s9x5/LCSC_COM_BOM.xlsx?dl=1>
 [lcsc_bom]:         <https://lcsc.com/user/bom>
-[flash_snescic]:    <.../wiki/Flashing-the-snesCIC>
+[flash_snescic]:    <../Flashing-the-snesCIC>
 [sa1_list]:         <https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips#List_of_Super_NES_games_that_use_enhancement_chips>
 
 [clk_gen]:          <https://www.aliexpress.com/item/33050011854.html>
@@ -137,18 +137,18 @@ If you buy parts for 10 Cart Readers at once you only pay **~$280** which brings
 [md_slot]:          <https://www.aliexpress.com/item/32952082207.html>
 [settings]:         <https://www.dropbox.com/s/06dnus50ikmsmya/pcb16.jpg?dl=0>
 [jlcpcb_fs]:        <https://jlcpcb.com/cheapest-PCB-way>
-[combined]:         <https://github.com/sanni/cartreader/blob/master/case/combined.stl>
+[combined]:         <../../blob/master/case/combined.stl>
 [cc3d]:             <https://www.craftcloud3d.com/>
-[case]:             <.../tree/master/case>
+[case]:             <../../tree/master/case>
 [screws]:          <https://www.ebay.com/itm/153446637938>
 [feet]:            <https://www.ebay.com/itm/192129706293>
 
 
-[enclosure]:        <.../wiki/Adding-an-enclosure>
+[enclosure]:        <../Adding-an-enclosure>
 [guiformat]:        <https://web.archive.org/web/20200930150014/http://www.ridgecrop.demon.co.uk/guiformat.exe>
 
 [n64_saves]:        <http://micro-64.com/database/gamesave.shtml>
-[repo_readme]:      <.../blob/master/README.md>
+[repo_readme]:      <../../blob/master/README.md>
 
 [ten_cr_anchor]:    <#ten_cr_anchor>
 [ten_cr]:           <https://dl.dropboxusercontent.com/s/20f143p01krurjs/white.jpg?dl=1>
@@ -162,7 +162,6 @@ If you buy parts for 10 Cart Readers at once you only pay **~$280** which brings
 [n64_con_ext]:      <https://www.aliexpress.com/item/4000211450286.html>
 [n64_slot_10]:      <https://www.aliexpress.com/item/32840171489.html>
 [snes_slot_10]:     <https://www.aliexpress.com/item/32628476315.html>
-[3D_print]:         <.../blob/master/case/combined_no_tabs.stl>
 [feet_10]:          <https://www.ebay.com/itm/192129706293>
 [screws_10]:        <https://www.ebay.com/itm/153446789295>
 [100nF_cap]:        <https://www.ebay.com/itm/252743416585>
@@ -180,5 +179,5 @@ If you buy parts for 10 Cart Readers at once you only pay **~$280** which brings
 [smd_btn]:          <https://www.aliexpress.com/item/2024658734.html>
 [tht_sw]:           <https://www.aliexpress.com/item/32827322833.html>
 [jlcpcb]:           <https://jlcpcb.com/quote>
-[cr_pcb]:           <...cartreader/raw/master/pcb/cartreader.zip>
+[cr_pcb]:           <../../raw/master/pcb/cartreader.zip>
    
