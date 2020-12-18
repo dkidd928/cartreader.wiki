@@ -1,84 +1,184 @@
-_In addition to this list you can find user submitted alternatives_ [_here._](https://github.com/sanni/cartreader/discussions/58)
+*In addition to this list you can find user submitted alternatives* [*here.*][discussion]
 You can also use this link to share your preferred vendors.
 
-![image](https://dl.dropboxusercontent.com/s/gd748qjj1u6p8pz/blue.jpg?dl=1) 
+![image][single_cr]
 
 # Parts list for building a single Cart Reader
-Total Cost: ~$50-$68 (depending on access to 3d printer)
+Total Cost: **~$50-$68** (depending on access to 3D printer)
 
-## Electronic components:    
-Download [this excel file](https://www.dropbox.com/s/pzq9ccqypj1s9x5/LCSC_COM_BOM.xlsx?dl=1) and upload it [to lcsc.com](https://lcsc.com/user/bom), then click on the blue add-to-cart button.     
-Total: $10 (new customers get a free shipping coupon during order)    
+## Electronic components:
+- Download [**this excel file**][lcsc_spreadsheet] and upload it [**to lcsc.com**][lcsc_bom], then click on the blue add-to-cart button.
+(**i**) **Note:** The **PIC12F629 microcontroller** from this spreadsheet needs to be [**flashed with the snesCIC**][flash_snescic] before soldering it to the Cart Reader PCB if you want to dump [**SA1 SNES games**][sa1_list].
 
-In case something is out of stock at LCSC you can have a look at the "Parts list for building 10 Cart Readers" below.  
+Total: **$10** (new customers get a free shipping coupon during order)
 
-## Arduino modules:   
-**Arduino Mega 2560:** https://www.aliexpress.com/item/32517341214.html      
-**microSD Module:** https://www.aliexpress.com/item/1000001126725.html   
-**0.96" 4 pin IIC OLED display(cart reader can work without a display using Serial Monitor too):** https://www.aliexpress.com/item/4000699784061.html       
-**SI5351A I2C Clock Generator(only needed for some special SNES carts):** https://www.aliexpress.com/item/33050011854.html   
-Total: $16  
+In case something is out of stock at LCSC you can have a look at the ["Parts list for building 10 Cart Readers"][ten_cr_anchor] below.
 
-## Cartridge slots:    
-**GB/GBA Slot:** https://www.aliexpress.com/item/4000290191316.html  
-**N64 Slot:** https://www.aliexpress.com/item/33002915153.html    
-**SNES Slot:** https://www.aliexpress.com/item/32914744213.html      
-**SEGA Mega Drive slot:** https://www.aliexpress.com/item/32952082207.html  
-**N64 controller extension cable:** https://www.aliexpress.com/item/4000211450286.html   
-Total: $18 (try to ask seller to combine shipping)   
+## Arduino modules:
+- **Arduino Mega 2560:** [aliexpress.com][arduino]
+- **microSD Module:** [aliexpress.com][microSD]
+- **0.96" 4 pin IIC OLED display** (*cart reader can work without a display using Serial Monitor too*): [aliexpress.com][oled]
+- **SI5351A I2C Clock Generator** (*only needed for some special SNES carts*) [aliexpress.com][clk_gen]
 
-## Cart Reader PCB:  
-Upload the file [cartreader.zip](https://github.com/sanni/cartreader/raw/master/pcb/cartreader.zip) to a PCB manufacturer like [JLCPCB](https://jlcpcb.com/quote). [Default settings](https://www.dropbox.com/s/06dnus50ikmsmya/pcb16.jpg?dl=0) are fine, just select the color you prefer.   
-Total: $2 (if it's your first time ordering from JLCPCB you get [free shipping](https://jlcpcb.com/cheapest-PCB-way))    
+Total: **$16**
+
+## Cartridge slots:
+- **GB/GBA Slot:** [aliexpress.com][gba_slot]
+- **N64 Slot:** [aliexpress.com][n64_slot]
+- **SNES Slot:** [aliexpress.com][snes_slot]
+- **SEGA Mega Drive slot:** [aliexpress.com][md_slot]
+- **N64 controller extension cable:** [aliexpress.com][n64_con_ext]
+
+Total: **$18** (try to ask seller to combine shipping)
+
+## Cart Reader PCB:
+- Upload the file [cartreader.zip][cr_pcb] to a PCB manufacturer like [JLCPCB][jlcpcb]. [Default settings][settings] are fine, just select the color you prefer.
+
+Total: **$2.00** (if it's your first time ordering from JLCPCB you get [free shipping][jlcpcb_fs])
 
 ## 3D printed parts:
-Upload the [combined STL file](https://github.com/sanni/cartreader/blob/master/case/combined.stl) to a 3d printer service like [Craftcloud3d](https://www.craftcloud3d.com/), select mm as units and PLA as material or print the [separate parts](https://github.com/sanni/cartreader/tree/master/case) yourself.     
-Total: $18 (or $1 if you got a 3d printer)
+- Upload the [combined STL file][combined] to a 3D printer service like [Craftcloud3d][cc3d], select **mm** as units and **PLA** as material or print the [separate parts][case] yourself.
+(**i**) **Note:** the combined STL file includes the necessary 3D printed parts for the bare bones build. If you are interested in an enclosure, check out the [**Adding an enclosure**][enclosure] Add-on page in the Wiki.
 
-## Screws:   
-eight self-tapping M2x8 screws: https://www.ebay.com/itm/153446637938   
-five rubber feet: https://www.ebay.com/itm/192129706293    
-Total: $3.30 
- 
-## Misc items:  
-Two wires(~AWG24) to solder the Arduino to the Cart Reader PCB     
-A microSD card(up to 32GB) formatted to Fat32 with 16k allocation size using [guiformat.exe](https://web.archive.org/web/20200930150014/http://www.ridgecrop.demon.co.uk/guiformat.exe).    
+Total: **$18.00** (or **$1.00** if you have a 3D printer)
 
-*You can leave out any part you don't need and the Cart Reader will still work since it's built fully modular. The only things you definitely need are the Arduino Mega, an SD card module and the slot for the cartridge you want to dump or the controller extension cable in case of the N64 Controller Pak.*    
+## Screws:
+- **8 (eight)** self-tapping M2x10 screws: [ebay.com][screws]
+- **5 (five)** rubber feet: [ebay.com][feet]
 
-![image](https://dl.dropboxusercontent.com/s/20f143p01krurjs/white.jpg?dl=1)   
+Total: **$3.30**
 
+## Misc items:
+- **2 (Two**) wires (*~AWG24*) to solder the Arduino to the Cart Reader PCB (*JST battery connectors are another option*)
+- A microSD card (*up to 32GB*) formatted to FAT32 with 16k allocation size using [guiformat.exe][guiformat].
+
+*You can leave out any part you don't need and the Cart Reader will still work since it's built fully modular. The only things you definitely need are the **Arduino Mega**, a **microSD card module** and **the slot for the cartridge** you want to dump or **the controller extension cable** in case of the N64 Controller Pak.*
+
+## Add-ons and Adapters:
+Be sure to check out the **Add-ons** pages in the Wiki.
+
+*Please be aware that some consoles are only supported with the use of adapters.*
+
+In order to read ROMs from all supported consoles, you will need to purchase parts (cartridge slots), as well as adapter PCBs. These lists should serve as a starting point for this build
+
+### Consoles supported in this build:
+- **Super Nintendo Entertainment System** (SNES)
+- **Nintendo 64** (N64)
+- **Game Boy** (DMG)
+- **Game Boy Color** (GBC)
+- **Game Boy Advance** (GBA)
+
+### Other supported media
+- **Nintendo 64 Controller Paks** *(Memory cards used for the games in the top list of [this link][n64_saves])*
+
+### Consoles supported with the use of Adapters:
+- **Nintendo Entertainment System** *(uses NES 72pin -> SNES 62pin adapter)*
+- **Family Computer** *(uses Famicom 60pin -> SNES 62pin adapter)*
+- **Sega Master System** *(uses SMS 50pin -> SMD/GEN 64pin adapter)*
+- **WonderSwan** *(uses WS 48pin -> SNES 62pin adapter)*
+- **Neo Geo Pocket** *(uses NGP 36pin -> SNES 46pin adapter)*
+
+### Other supported media with the use of Adapters:
+- **Flashrom chips** *(see complete list [here][repo_readme])*
+- **Eprom chips** *(see complete list [here][repo_readme])*
+
+---
+
+![image][ten_cr]
+
+<a name="ten_cr_anchor"></a>
 # Parts list for building 10 Cart Readers
-Total cost: ~$28 per unit   
+Total cost: **~$28** per unit
 
-If you buy parts for 10 Cart Readers at once you only pay ~$280 which brings the price per unit down quite a bit thanks to economy of scale. This assumes that you have a 3D printer and a programmer for the PIC12F629 already. Prices may vary over time.  
+If you buy parts for 10 Cart Readers at once you only pay **~$280** which brings the price per unit down quite a bit thanks to economy of scale. This assumes that you have a 3D printer and a programmer for the PIC12F629 already. Prices may vary over time.
 
-| Category | Name | # of parts included | # of parts needed per Reader | Order this many times | Total price | Link |  
-| --- | --- | --- | --- | --- | --- | --- | 
-| Arduino | Arduino Mega | 1 | 1 | 10x | $89.20 | https://www.aliexpress.com/item/Mega-2560-CH340G-ATmega2560-16AU-Compatible-for-Arduino-Mega-2560/32517341214.html |  
-| Arduino | Clock Generator | 1 | 1 | 10x | $34.05 | https://www.aliexpress.com/item/DC-3V-5V-CJMCU-5351-Si5351A-Si5351-I2C-Clock-Generator-Breakout-Board-Module-Signal-Generator-Clock/32960745386.html |  
-| Arduino | micro SD Module | 1 | 1 | 10x | $3.60 | https://www.aliexpress.com/item/Micro-SD-card-mini-TF-card-reader-module-SPI-interfaces-with-level-converter-chip/1000001126725.html |  
-| Arduino | 0.96" 4-pin OLED | 1 | 1 | 10x | $22.55 | https://www.aliexpress.com/item/4000699784061.html |  
-| Cart slot | GBA cart slot | 10 | 1 | 1x | $14.67 | https://www.aliexpress.com/item/10PCS-For-Nintendo-DS-NDS-Game-Cartridge-Card-Reader-Slot-2-Repair-Part-For-GBA/32679616019.html |  
-| Cart slot | MD cart slot | 10 | 1 | 1x | $18.32 | https://www.aliexpress.com/item/10pcs-Replacement-64-Pin-Connector-Game-Cartridge-Card-Slot-for-SEGA-Genesis-for-Mega-Drive-Clone/32818505280.html |  
-| Cart slot | N64 Controller Extension | 10 | 1 | 10x | $14.90 | https://www.aliexpress.com/item/Data-NEW-Best-Price-6-Feet-Durable-Extended-Extension-Cable-Cord-for-Nintendo-64-N64-Controller/32908171331.html |  
-| Cart slot | N64 cart slot | 10 | 1 | 1x | $16.86 | https://www.aliexpress.com/item/10PCS-50Pins-Slot-for-Sega-Mark-III-Or-For-N64-Game-Cartridge-for-Nintendo-64-Console/32840171489.html |  
-| Cart slot | SNES cart slot | 10 | 1 | 1x | $20.03 | https://www.aliexpress.com/item/for-SFC-SNES-Card-Slot-2-5mm-Interval/32628476315.html |  
-| Case | 3D Print | 1 | 1 | 10x | $6.00 | 130g PLA and 20h print time total for 10 sets. https://github.com/sanni/cartreader/blob/master/case/combined_no_tabs.stl 
-| Case | Rubber feet | 100 | 5 | 1x | $1.34 | https://www.ebay.com/itm/192129706293 |  
-| Case | M2x8 screw | 20 | 8 | 4x | $4 | https://www.ebay.com/itm/153446789295 |    
-| Electronics | 100nF capacitor | 100 | 1 | 1x | $1.09 | https://www.ebay.com/itm/252743416585 |  
-| Electronics | 10K resistor | 100 | 2 | 1x | $0.99 | https://www.ebay.com/itm/351519727467 |  
-| Electronics | 1K resistor | 100 | 1 | 1x | $0.99 | https://www.ebay.com/itm/301723802475 |  
-| Electronics | 1x40 male pinheader | 20 | 3 | 2x | $2.88 | https://www.ebay.com/itm/351496412657 |  
-| Electronics | 1x6 female pinheader | 20 | 1 | 1x | $1.45 | https://www.ebay.com/itm/322909841013 |  
-| Electronics | 1x7 female pinheader | 10 | 1 | 1x | $1.28 | https://www.ebay.com/itm/291916775614 |  
-| Electronics | 220R resistor | 100 | 3 | 1x | $0.99 | https://www.ebay.com/itm/191674303848 |  
-| Electronics | 22uF Tantalum 0805 | 10 | 1 | 1x | $1.65 | https://www.ebay.com/itm/302067970928 |  
-| Electronics | AMS1117 | 12 | 1 | 1x | $0.99 | https://www.ebay.com/itm/301724229757 |  
-| Electronics | 470uF capacitor | 10 | 1 | 1x | $1.83 | https://www.ebay.com/itm/252622023449 |  
-| Electronics | PIC12F629(flash with snesCIC) | 10 | 1 | 1x | $4.47 | https://www.ebay.com/itm/351493997553 |  
-| Electronics | RGB LED | 20 | 1 | 1x | $2.04 | https://www.ebay.com/itm/351492942441 |  
-| Electronics | SMD push button (4.3MM) | 50 | 2 | 1x | $1.87 | https://www.aliexpress.com/item/4-4-1-5MM-4x4x1-5H-1-5MM-SMD-4-Waterproof-copper-head-Touch-micro-switch/2024658734.html |  
-| Electronics | THT slide switch | 50 | 5 | 1x | $1.58 | https://www.aliexpress.com/item/50PCS-YT1998Y-SK12D07-Toggle-Switch-3Pin-PCB-2-Position-1P2T-SPDT-Miniature-Slide-Switch-Side-Knob/32827322833.html | 
-| PCB | Cart Reader PCB | 10 | 1 | 1x | $9.41 | https://jlcpcb.com/quote https://github.com/sanni/cartreader/raw/master/pcb/cartreader.zip 
+| Category | Name | # of parts included | # of parts needed per Reader | Order this many times | Total price | Link |
+| --- | --- | --- | --- | --- | --- | --- |
+| Arduino     | Arduino Mega                  | 1   | 1 | 10x | $89.20 | [aliexpress.com][arduino]      |
+| Arduino     | Clock Generator               | 1   | 1 | 10x | $34.05 | [aliexpress.com][clk_gen_10]   |
+| Arduino     | micro SD Module               | 1   | 1 | 10x | $3.60  | [aliexpress.com][microSD]      |
+| Arduino     | 0.96" 4-pin OLED              | 1   | 1 | 10x | $22.55 | [aliexpress.com][oled]         |
+| Cart slot   | GBA cart slot                 | 10  | 1 | 1x  | $14.67 | [aliexpress.com][gba_slot_10]  |
+| Cart slot   | MD cart slot                  | 10  | 1 | 1x  | $18.32 | [aliexpress.com][md_slot_10]   |
+| Cart slot   | N64 Controller Extension      | 10  | 1 | 10x | $14.90 | [aliexpress.com][n64_con_ext]  |
+| Cart slot   | N64 cart slot                 | 10  | 1 | 1x  | $16.86 | [aliexpress.com][n64_slot]     |
+| Cart slot   | SNES cart slot                | 10  | 1 | 1x  | $20.03 | [aliexpress.com][snes_slot_10] |
+| Case        | 3D Print                      | 1   | 1 | 10x | $6.00  | 130g PLA and 20h print time total for 10 sets.<br/>[...case/combined_no_tabs.stl][3D_print]|
+| Case        | Rubber feet                   | 100 | 5 | 1x  | $1.34  | [ebay.com][feet]               |
+| Case        | M2x10 screw                   | 20  | 8 | 4x  | $4.00  | [ebay.com][screws]             |
+| Electronics | 100nF capacitor               | 100 | 1 | 1x  | $1.09  | [ebay.com][100nF_cap]          |
+| Electronics | 10K resistor                  | 100 | 2 | 1x  | $0.99  | [ebay.com][10K_res]            |
+| Electronics | 1K resistor                   | 100 | 1 | 1x  | $0.99  | [ebay.com][1K_res]             |
+| Electronics | 1x40 male pinheader           | 20  | 3 | 2x  | $2.88  | [ebay.com][1x40_header]        |
+| Electronics | 1x6 female pinheader          | 20  | 1 | 1x  | $1.45  | [ebay.com][1x6_header]         |
+| Electronics | 1x7 female pinheader          | 10  | 1 | 1x  | $1.28  | [ebay.com][1x7_header]         |
+| Electronics | 220R resistor                 | 100 | 3 | 1x  | $0.99  | [ebay.com][220R_res]           |
+| Electronics | 22uF Tantalum 0805            | 10  | 1 | 1x  | $1.65  | [ebay.com][22uF_cap]           |
+| Electronics | AMS1117                       | 12  | 1 | 1x  | $0.99  | [ebay.com][AMS_117_reg]        |
+| Electronics | 470uF capacitor               | 10  | 1 | 1x  | $1.83  | [ebay.com][470uF_cap]          |
+| Electronics | PIC12F629(flash with snesCIC) | 10  | 1 | 1x  | $4.47  | [ebay.com][PIC_mc]             |
+| Electronics | RGB LED                       | 20  | 1 | 1x  | $2.04  | [ebay.com][rgb_led]            |
+| Electronics | SMD push button (4.3MM)       | 50  | 2 | 1x  | $1.87  | [aliexpress.com][smd_btn]      |
+| Electronics | THT slide switch              | 50  | 5 | 1x  | $1.58  | [aliexpress.com][tht_sw]       |
+| PCB         | Cart Reader PCB               | 10  | 1 | 1x  | $9.41  | [jlcpcb.com/quote][jlcpcb]<br/>[...pcb/cartreader.zip][cr_pcb] |
+
+[discussion]:       <https://github.com/sanni/cartreader/discussions/58>
+[single_cr]:        <https://dl.dropboxusercontent.com/s/gd748qjj1u6p8pz/blue.jpg?dl=1>
+[lcsc_spreadsheet]: <https://www.dropbox.com/s/pzq9ccqypj1s9x5/LCSC_COM_BOM.xlsx?dl=1>
+[lcsc_bom]:         <https://lcsc.com/user/bom>
+[flash_snescic]:    <.../wiki/Flashing-the-snesCIC>
+[sa1_list]:         <https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips#List_of_Super_NES_games_that_use_enhancement_chips>
+
+[clk_gen]:          <https://www.aliexpress.com/item/33050011854.html>
+
+[gba_slot]:         <https://www.aliexpress.com/item/4000290191316.html>
+[n64_slot]:         <https://www.aliexpress.com/item/33002915153.html>
+[snes_slot]:        <https://www.aliexpress.com/item/32914744213.html>
+[md_slot]:          <https://www.aliexpress.com/item/32952082207.html>
+[settings]:         <https://www.dropbox.com/s/06dnus50ikmsmya/pcb16.jpg?dl=0>
+[jlcpcb_fs]:        <https://jlcpcb.com/cheapest-PCB-way>
+[combined]:         <https://github.com/sanni/cartreader/blob/master/case/combined.stl>
+[cc3d]:             <https://www.craftcloud3d.com/>
+[case]:             <.../tree/master/case>
+[screws]:          <https://www.ebay.com/itm/153446637938>
+[feet]:            <https://www.ebay.com/itm/192129706293>
+
+
+[enclosure]:        <.../wiki/Adding-an-enclosure>
+[guiformat]:        <https://web.archive.org/web/20200930150014/http://www.ridgecrop.demon.co.uk/guiformat.exe>
+
+[n64_saves]:        <http://micro-64.com/database/gamesave.shtml>
+[repo_readme]:      <.../blob/master/README.md>
+
+[ten_cr_anchor]:    <#ten_cr_anchor>
+[ten_cr]:           <https://dl.dropboxusercontent.com/s/20f143p01krurjs/white.jpg?dl=1>
+
+[arduino]:          <https://www.aliexpress.com/item/32517341214.html>
+[clk_gen_10]:       <https://www.aliexpress.com/item/32960745386.html>
+[microSD]:          <https://www.aliexpress.com/item/1000001126725.html>
+[oled]:             <https://www.aliexpress.com/item/4000699784061.html>
+[gba_slot_10]:      <https://www.aliexpress.com/item/32679616019.html>
+[md_slot_10]:       <https://www.aliexpress.com/item/32818505280.html>
+[n64_con_ext]:      <https://www.aliexpress.com/item/4000211450286.html>
+[n64_slot_10]:      <https://www.aliexpress.com/item/32840171489.html>
+[snes_slot_10]:     <https://www.aliexpress.com/item/32628476315.html>
+[3D_print]:         <.../blob/master/case/combined_no_tabs.stl>
+[feet_10]:          <https://www.ebay.com/itm/192129706293>
+[screws_10]:        <https://www.ebay.com/itm/153446789295>
+[100nF_cap]:        <https://www.ebay.com/itm/252743416585>
+[10K_res]:          <https://www.ebay.com/itm/351519727467>
+[1K_res]:           <https://www.ebay.com/itm/301723802475>
+[1x40_header]:      <https://www.ebay.com/itm/351496412657>
+[1x6_header]:       <https://www.ebay.com/itm/322909841013>
+[1x7_header]:       <https://www.ebay.com/itm/291916775614>
+[220R_res]:         <https://www.ebay.com/itm/191674303848>
+[22uF_cap]:         <https://www.ebay.com/itm/302067970928>
+[AMS_117_reg]:      <https://www.ebay.com/itm/301724229757>
+[470uF_cap]:        <https://www.ebay.com/itm/252622023449>
+[PIC_mc]:           <https://www.ebay.com/itm/351493997553>
+[rgb_led]:          <https://www.ebay.com/itm/351492942441>
+[smd_btn]:          <https://www.aliexpress.com/item/2024658734.html>
+[tht_sw]:           <https://www.aliexpress.com/item/32827322833.html>
+[jlcpcb]:           <https://jlcpcb.com/quote>
+[cr_pcb]:           <...cartreader/raw/master/pcb/cartreader.zip>
+   
