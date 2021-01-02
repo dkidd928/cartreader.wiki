@@ -179,5 +179,5 @@ If you buy parts for 10 Cart Readers at once you only pay **~$280** which brings
 [smd_btn]:          <https://www.aliexpress.com/item/2024658734.html>
 [tht_sw]:           <https://www.aliexpress.com/item/32827322833.html>
 [jlcpcb]:           <https://jlcpcb.com/quote>
-[cr_pcb]:           <../../raw/master/pcb/cartreader.zip>
+[cr_pcb]:           <../raw/master/pcb/cartreader.zip>
    
